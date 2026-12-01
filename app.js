@@ -29,7 +29,7 @@ const WORDS = [
 ["Health","sağlık","helth","Health is more important than money.","Sağlık paradan daha önemlidir."],
 ["Wonder","merak etmek","WUN-der","I wonder what happened.","Ne olduğunu merak ediyorum."],
 ["Worth","değer, değmek","wurth","This book is worth reading.","Bu kitap okumaya değer."],
-  ["Accept","kabul etmek","ək-SEPT","Please accept my apology.","Lütfen özrümü kabul et."],
+["Accept","kabul etmek","ək-SEPT","Please accept my apology.","Lütfen özrümü kabul et."],
 ["Allow","izin vermek","ə-LOW","Phones are not allowed in class.","Sınıfta telefonlara izin verilmiyor."],
 ["Arrive","varmak, ulaşmak","ə-RIVE","The train will arrive at noon.","Tren öğleyin varacak."],
 ["Avoid","kaçınmak, sakınmak","ə-VOID","I try to avoid fast food.","Fast food'dan kaçınmaya çalışıyorum."],
@@ -49,7 +49,7 @@ const WORDS = [
 ["Promise","söz vermek","PROM-is","I promise I will be on time.","Zamanında olacağıma söz veriyorum."],
 ["Reason","sebep, neden","REE-zən","Tell me the reason why.","Bunun sebebini bana söyle."],
 ["Support","desteklemek, destek","sə-PORT","Good friends support each other.","İyi arkadaşlar birbirini destekler."],
-  ["Ability","yetenek, beceri","ə-BIL-ə-tee","She has the ability to learn fast.","Hızlı öğrenme yeteneğine sahip."],
+["Ability","yetenek, beceri","ə-BIL-ə-tee","She has the ability to learn fast.","Hızlı öğrenme yeteneğine sahip."],
 ["Abroad","yurt dışı","ə-BRAWD","He wants to study abroad.","Yurt dışında eğitim görmek istiyor."],
 ["Accident","kaza","AK-si-dənt","Drive carefully to avoid an accident.","Kazadan kaçınmak için dikkatli sür."],
 ["Account","hesap","ə-KOUNT","I opened a new bank account.","Yeni bir banka hesabı açtım."],
@@ -304,7 +304,8 @@ function save(){localStorage.setItem("vf-learned",JSON.stringify([...learned]));
 function renderDaily(){const w=WORDS[currentIndex()];$("hour-label").textContent=new Date().toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});$("daily-word").textContent=w.english;$("daily-pron").textContent=w.pronunciation;$("daily-meaning").textContent=w.meaning;$("daily-example").textContent=w.example;$("daily-translation").textContent=w.translation;$("learn-btn").disabled=learned.has(w.english);$("learn-btn").textContent=learned.has(w.english)?"✓  Öğrenildi":"✓  Öğrendim"}
 function renderProgress(){$("progress-text").textContent=`${learned.size} / ${WORDS.length}`;$("progress-bar").style.width=`${learned.size/WORDS.length*100}%`}
 function row(w){const el=document.createElement("div");el.className="word-row";const info=document.createElement("div");info.className="word-info";const b=document.createElement("b");b.textContent=w.english;const s=document.createElement("small");s.textContent=w.meaning;info.append(b,s);const sound=document.createElement("button");sound.className="icon-btn";sound.textContent="🔊";sound.onclick=()=>speak(w.english);el.append(info,sound);if(learned.has(w.english)){const mark=document.createElement("span");mark.className="learned-mark";mark.textContent="✓";el.append(mark)}return el}
-function renderLists(){$("word-list").replaceChildren(...WORDS.map(row));const list=WORDS.filter(w=>learned.has(w.english));$("review-list").replaceChildren(...list.map(row));$("empty-review").style.display=list.length?"none":"block"}function newQuiz(){
+function renderLists(){$("word-list").replaceChildren(...WORDS.map(row));const list=WORDS.filter(w=>learned.has(w.english));$("review-list").replaceChildren(...list.map(row));$("empty-review").style.display=list.length?"none":"block"}
+function newQuiz(){
   answered=false;
   const candidates=WORDS.filter(w=>w!==currentQuiz);
   currentQuiz=candidates[Math.floor(Math.random()*candidates.length)];
@@ -345,7 +346,6 @@ function renderLists(){$("word-list").replaceChildren(...WORDS.map(row));const l
   });
 }
 document.querySelectorAll(".nav-item").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("selected",b===btn));document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active",s.id===btn.dataset.tab));if(btn.dataset.tab==="quiz"&&!currentQuiz)newQuiz()}));
-document.querySelectorAll(".nav-item").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("selected",b===btn));document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active",s.id===btn.dataset.tab));if(btn.dataset.tab==="quiz"&&!currentQuiz)newQuiz()})); 
 $("speak-daily").onclick=()=>speak(WORDS[currentIndex()].english);
 $("learn-btn").onclick=()=>{learned.add(WORDS[currentIndex()].english);save();renderDaily()};
 $("next-question").onclick=()=>{quizNo++;newQuiz()};

@@ -28,7 +28,27 @@ const WORDS = [
 ["Various","çeşitli","VAIR-ee-əs","The shop sells various products.","Mağaza çeşitli ürünler satıyor."],
 ["Health","sağlık","helth","Health is more important than money.","Sağlık paradan daha önemlidir."],
 ["Wonder","merak etmek","WUN-der","I wonder what happened.","Ne olduğunu merak ediyorum."],
-["Worth","değer, değmek","wurth","This book is worth reading.","Bu kitap okumaya değer."]
+["Worth","değer, değmek","wurth","This book is worth reading.","Bu kitap okumaya değer."],
+  ["Accept","kabul etmek","ək-SEPT","Please accept my apology.","Lütfen özrümü kabul et."],
+["Allow","izin vermek","ə-LOW","Phones are not allowed in class.","Sınıfta telefonlara izin verilmiyor."],
+["Arrive","varmak, ulaşmak","ə-RIVE","The train will arrive at noon.","Tren öğleyin varacak."],
+["Avoid","kaçınmak, sakınmak","ə-VOID","I try to avoid fast food.","Fast food'dan kaçınmaya çalışıyorum."],
+["Belong","ait olmak","bi-LONG","Does this jacket belong to you?","Bu ceket sana mı ait?"],
+["Chance","şans, ihtimal","CHANS","Give me one more chance.","Bana bir şans daha ver."],
+["Compare","karşılaştırmak","kəm-PAIR","Compare the two prices first.","Önce iki fiyatı karşılaştır."],
+["Complete","tamamlamak, tam","kəm-PLEET","Did you complete your homework?","Ödevini tamamladın mı?"],
+["Continue","devam etmek","kən-TIN-yoo","Let's continue after lunch.","Öğle yemeğinden sonra devam edelim."],
+["Describe","tarif etmek, anlatmak","di-SKRIBE","Can you describe the man?","Adamı tarif edebilir misin?"],
+["Effort","çaba, gayret","EF-ərt","Success takes real effort.","Başarı gerçek çaba gerektirir."],
+["Explain","açıklamak","ik-SPLAIN","Please explain this rule again.","Lütfen bu kuralı tekrar açıkla."],
+["Famous","ünlü, meşhur","FAY-məs","That cafe is famous for coffee.","O kafe kahvesiyle ünlüdür."],
+["Happen","olmak, meydana gelmek","HAP-ən","What happened yesterday?","Dün ne oldu?"],
+["Invite","davet etmek","in-VITE","We invited them to dinner.","Onları yemeğe davet ettik."],
+["Mention","bahsetmek, değinmek","MEN-shən","She didn't mention the time.","Saatten bahsetmedi."],
+["Notice","fark etmek","NOH-tis","Did you notice the change?","Değişikliği fark ettin mi?"],
+["Promise","söz vermek","PROM-is","I promise I will be on time.","Zamanında olacağıma söz veriyorum."],
+["Reason","sebep, neden","REE-zən","Tell me the reason why.","Bunun sebebini bana söyle."],
+["Support","desteklemek, destek","sə-PORT","Good friends support each other.","İyi arkadaşlar birbirini destekler."]
 ].map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 
 const getLearned=()=>{try{return new Set(JSON.parse(localStorage.getItem("vf-learned")||"[]"))}catch{return new Set()}};

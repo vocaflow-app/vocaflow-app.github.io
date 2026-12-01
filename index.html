@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d1c">
+  <meta name="description" content="A2 İngilizce kelime öğrenme uygulaması">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>VocaFlow</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div><div class="brand">VOCA<span>FLOW</span></div><div class="tagline">Kelime dünyana hoş geldin</div></div>
+      <div class="level-pill">A2 <span>•</span> EN</div>
+    </header>
+
+    <main>
+      <section id="home" class="screen active">
+        <div class="section-kicker">WORD OF THE HOUR <span id="hour-label"></span></div>
+        <article class="word-hero">
+          <div class="hero-top"><span class="tiny-pill">A2 VOCABULARY</span><span class="spark">✦</span></div>
+          <div class="word" id="daily-word">Discover</div>
+          <div class="pron-row"><span id="daily-pron">di-SKUV-er</span><button class="sound-btn" id="speak-daily" aria-label="Telaffuzu dinle">🔊</button></div>
+          <div class="line"></div>
+          <div class="mini-label">TÜRKÇE ANLAMI</div>
+          <div class="meaning" id="daily-meaning">keşfetmek</div>
+          <div class="mini-label example-label">ÖRNEK CÜMLE</div>
+          <p class="example" id="daily-example">I want to discover new places.</p>
+          <p class="translation" id="daily-translation">Yeni yerler keşfetmek istiyorum.</p>
+          <button class="primary-btn" id="learn-btn">✓ &nbsp; Öğrendim</button>
+        </article>
+        <div class="progress-head"><b>Öğrenme durumun</b><span id="progress-text">0 / 30</span></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+        <div class="tip-card"><span>✧</span><div><b>Bugünün önerisi</b><p>Her gün 5 kelime öğren, öğrendiklerini tekrar et.</p></div></div>
+        <p class="offline-note">● Kelimelerin cihazında saklanır. İnternet gerekmez.</p>
+      </section>
+
+      <section id="cards" class="screen">
+        <div class="screen-heading"><div class="section-kicker">VOCABULARY</div><h1>Kelime kartları</h1><p>Bir kelime seç, anlamını öğren ve seslendir.</p></div>
+        <div id="word-list" class="word-list"></div>
+      </section>
+
+      <section id="quiz" class="screen">
+        <div class="screen-heading"><div class="section-kicker">DAILY PRACTICE</div><h1>Kendini dene</h1><p>Doğru Türkçe anlamı bul.</p></div>
+        <article class="quiz-card">
+          <div class="quiz-meta">KELİME TESTİ <span id="quiz-number">01</span></div>
+          <div class="quiz-word" id="quiz-word">Achieve</div>
+          <p class="quiz-question">Bu kelimenin Türkçe anlamı nedir?</p>
+          <div id="quiz-options" class="options"></div>
+          <div id="quiz-feedback" class="feedback"></div>
+          <button class="primary-btn hidden" id="next-question">Sonraki soru →</button>
+        </article>
+        <div class="score-line">Doğru cevap: <b id="score">0</b></div>
+      </section>
+
+      <section id="review" class="screen">
+        <div class="screen-heading"><div class="section-kicker">YOUR COLLECTION</div><h1>Tekrar zamanı</h1><p>Öğrendiğin kelimeleri yeniden gözden geçir.</p></div>
+        <div id="review-list" class="word-list"></div>
+        <div id="empty-review" class="empty-state">Henüz tekrar listende kelime yok.<br>Ana sayfadan kelimeleri öğrendim olarak işaretleyebilirsin.</div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item selected" data-tab="home"><span>⌂</span><small>Ana sayfa</small></button>
+      <button class="nav-item" data-tab="cards"><span>▤</span><small>Kartlar</small></button>
+      <button class="nav-item" data-tab="quiz"><span>◎</span><small>Test</small></button>
+      <button class="nav-item" data-tab="review"><span>▣</span><small>Tekrar</small></button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -344,6 +344,7 @@ function renderLists(){$("word-list").replaceChildren(...WORDS.map(row));const l
     holder.append(btn);
   });
 }
+document.querySelectorAll(".nav-item").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("selected",b===btn));document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active",s.id===btn.dataset.tab));if(btn.dataset.tab==="quiz"&&!currentQuiz)newQuiz()})); 
 $("speak-daily").onclick=()=>speak(WORDS[currentIndex()].english);
 $("learn-btn").onclick=()=>{learned.add(WORDS[currentIndex()].english);save();renderDaily()};
 $("next-question").onclick=()=>{quizNo++;newQuiz()};

@@ -292,7 +292,8 @@ const WORDS = [
 ["Comment","yorum","KOM-ent","Leave a comment below the video.","Videonun altına bir yorum bırak."],
 ["Common","yaygın, ortak","KOM-ən","This is a very common mistake.","Bu çok yaygın bir hatadır."],
 ["Communicate","iletişim kurmak","kə-MYOO-ni-kayt","We communicate by email every day.","Her gün e-posta ile iletişim kuruyoruz."]
-].map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
+].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
+ .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 
 const getLearned=()=>{try{return new Set(JSON.parse(localStorage.getItem("vf-learned")||"[]"))}catch{return new Set()}};
 let learned=getLearned(), quizNo=0, score=0, answered=false, currentQuiz=null;
@@ -303,9 +304,46 @@ function save(){localStorage.setItem("vf-learned",JSON.stringify([...learned]));
 function renderDaily(){const w=WORDS[currentIndex()];$("hour-label").textContent=new Date().toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});$("daily-word").textContent=w.english;$("daily-pron").textContent=w.pronunciation;$("daily-meaning").textContent=w.meaning;$("daily-example").textContent=w.example;$("daily-translation").textContent=w.translation;$("learn-btn").disabled=learned.has(w.english);$("learn-btn").textContent=learned.has(w.english)?"✓  Öğrenildi":"✓  Öğrendim"}
 function renderProgress(){$("progress-text").textContent=`${learned.size} / ${WORDS.length}`;$("progress-bar").style.width=`${learned.size/WORDS.length*100}%`}
 function row(w){const el=document.createElement("div");el.className="word-row";const info=document.createElement("div");info.className="word-info";const b=document.createElement("b");b.textContent=w.english;const s=document.createElement("small");s.textContent=w.meaning;info.append(b,s);const sound=document.createElement("button");sound.className="icon-btn";sound.textContent="🔊";sound.onclick=()=>speak(w.english);el.append(info,sound);if(learned.has(w.english)){const mark=document.createElement("span");mark.className="learned-mark";mark.textContent="✓";el.append(mark)}return el}
-function renderLists(){$("word-list").replaceChildren(...WORDS.map(row));const list=WORDS.filter(w=>learned.has(w.english));$("review-list").replaceChildren(...list.map(row));$("empty-review").style.display=list.length?"none":"block"}
-function newQuiz(){answered=false;const pool=WORDS.filter(w=>w!==currentQuiz);currentQuiz=WORDS[Math.floor(Math.random()*WORDS.length)];const options=[currentQuiz,...pool.sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5);$("quiz-number").textContent=String(quizNo+1).padStart(2,"0");$("quiz-word").textContent=currentQuiz.english;$("quiz-feedback").textContent="";$("next-question").classList.add("hidden");const holder=$("quiz-options");holder.replaceChildren();options.forEach(w=>{const btn=document.createElement("button");btn.className="option";btn.textContent=w.meaning;btn.onclick=()=>{if(answered)return;answered=true;const ok=w===currentQuiz;if(ok){score++;$("score").textContent=score} [...holder.children].forEach(c=>{c.disabled=true;if(c.textContent===currentQuiz.meaning)c.classList.add("correct")});if(!ok)btn.classList.add("wrong");$("quiz-feedback").textContent=ok?"Harika! Doğru cevap.":`Doğru cevap: ${currentQuiz.meaning}`;$("next-question").classList.remove("hidden")};holder.append(btn)})}
-document.querySelectorAll(".nav-item").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("selected",b===btn));document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active",s.id===btn.dataset.tab));if(btn.dataset.tab==="quiz"&&!currentQuiz)newQuiz()}));
+function renderLists(){$("word-list").replaceChildren(...WORDS.map(row));const list=WORDS.filter(w=>learned.has(w.english));$("review-list").replaceChildren(...list.map(row));$("empty-review").style.display=list.length?"none":"block"}function newQuiz(){
+  answered=false;
+  const candidates=WORDS.filter(w=>w!==currentQuiz);
+  currentQuiz=candidates[Math.floor(Math.random()*candidates.length)];
+  const usedMeanings=new Set([currentQuiz.meaning]);
+  const distractors=[];
+  for(const w of [...WORDS].sort(()=>Math.random()-.5)){
+    if(!usedMeanings.has(w.meaning)){
+      usedMeanings.add(w.meaning);
+      distractors.push(w);
+      if(distractors.length===3)break;
+    }
+  }
+  const options=[currentQuiz,...distractors].sort(()=>Math.random()-.5);
+  $("quiz-number").textContent=String(quizNo+1).padStart(2,"0");
+  $("quiz-word").textContent=currentQuiz.english;
+  $("quiz-feedback").textContent="";
+  $("next-question").classList.add("hidden");
+  const holder=$("quiz-options");
+  holder.replaceChildren();
+  options.forEach(w=>{
+    const btn=document.createElement("button");
+    btn.className="option";
+    btn.textContent=w.meaning;
+    btn.onclick=()=>{
+      if(answered)return;
+      answered=true;
+      const ok=w===currentQuiz;
+      if(ok){score++;$("score").textContent=score}
+      [...holder.children].forEach(c=>{
+        c.disabled=true;
+        if(c.textContent===currentQuiz.meaning)c.classList.add("correct");
+      });
+      if(!ok)btn.classList.add("wrong");
+      $("quiz-feedback").textContent=ok?"Harika! Doğru cevap.":`Doğru cevap: ${currentQuiz.meaning}`;
+      $("next-question").classList.remove("hidden");
+    };
+    holder.append(btn);
+  });
+}
 $("speak-daily").onclick=()=>speak(WORDS[currentIndex()].english);
 $("learn-btn").onclick=()=>{learned.add(WORDS[currentIndex()].english);save();renderDaily()};
 $("next-question").onclick=()=>{quizNo++;newQuiz()};

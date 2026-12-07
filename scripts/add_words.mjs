@@ -8,7 +8,7 @@ if (!API_KEY) {
 
 const APP_PATH = "app.js";
 const SW_PATH = "sw.js";
-const WORDS_PER_RUN = 100;
+const WORDS_PER_RUN = 150;
 
 const appSrc = fs.readFileSync(APP_PATH, "utf8");
 const existing = new Set();
@@ -18,7 +18,7 @@ for (const m of appSrc.matchAll(/^\["([^"]+)",/gm)) {
 
 const existingList = [...existing].join(", ");
 const prompt = `Sen bir İngilizce-Türkçe kelime öğrenme uygulaması (VocaFlow) için içerik üreticisin.
-Mevcut listede OLMAYAN, günlük hayatta veya iş/akademik İngilizcede faydalı ${WORDS_PER_RUN+4} yeni İngilizce kelime üret.
+Mevcut listede OLMAYAN, günlük hayatta veya iş/akademik İngilizcede faydalı ${WORDS_PER_RUN+40} yeni İngilizce kelime üret.
 
 Kurallar:
 1. "english": Tek kelime, baş harfi büyük (ör. "Resilient"). Şu listedekilerden HİÇBİRİ olmamalı: ${existingList}

@@ -1031,7 +1031,8 @@ const WORDS = [
 ["Trajectory", "izlenen yörünge, gidişat", "trə-JEK-tə-ree", "The company is on a positive growth trajectory this year.", "Şirket bu yıl olumlu bir büyüme gidişatına sahip."],
 ["Friction", "sürtüşme, anlaşmazlık", "FRIK-shən", "There was some friction between the two departments.", "İki departman arasında biraz sürtüşme vardı."],
 ["Empathy", "empati, duygudaşlık", "EM-puh-thee", "A good leader must show empathy towards the team.", "İyi bir lider ekibine karşı empati göstermelidir."],
-["Autonomy", "özerklik, bağımsızlık", "aw-TAH-nuh-mee", "Employees appreciate having autonomy in their projects.", "Çalışanlar projelerinde özerkliğe sahip olmaktan memnuniyet duyarlar."]
+["Autonomy", "özerklik, bağımsızlık", "aw-TAH-nuh-mee", "Employees appreciate having autonomy in their projects.", "Çalışanlar projelerinde özerkliğe sahip olmaktan memnuniyet duyarlar."],
+["Quintessential", "en tipik, özünü yansıtan, mükemmel örnek", "kwin-tuh-SEN-shuhl", "He is the quintessential British gentleman.", "O, en tipik İngiliz beyefendisidir."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

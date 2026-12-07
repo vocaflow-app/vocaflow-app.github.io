@@ -1005,7 +1005,11 @@ const WORDS = [
 ["Mellifluous", "kulağa hoş gelen, tatlı sesli", "muh-LI-floo-uhs", "She has a mellifluous voice that instantly calms the audience.", "Dinleyicileri anında sakinleştiren kulağa hoş gelen bir sesi var."],
 ["Vibrant", "canlı, hareketli, rengarenk", "VAI-bruhnt", "The city center is vibrant with street musicians and cafes.", "Şehir merkezi sokak müzisyenleri ve kafelerle canlı."],
 ["Eloquent", "güzel konuşan, ifade gücü yüksek", "E-luh-kwuhnt", "His eloquent speech inspired everyone in the conference room.", "Onun etkileyici konuşması toplantı odasındaki herkese ilham verdi."],
-["Resilience", "dayanıklılık, zorlukların üstesinden gelme yeteneği", "ri-ZI-lyuhns", "Her resilience during the crisis truly amazed all her colleagues.", "Kriz sırasındaki dayanıklılığı gerçekten tüm meslektaşlarını şaşırttı."]
+["Resilience", "dayanıklılık, zorlukların üstesinden gelme yeteneği", "ri-ZI-lyuhns", "Her resilience during the crisis truly amazed all her colleagues.", "Kriz sırasındaki dayanıklılığı gerçekten tüm meslektaşlarını şaşırttı."],
+["Pivotal", "çok önemli, hayati", "PIH-vuh-tuhl", "This meeting is pivotal for the future of our company.", "Bu toplantı şirketimizin geleceği için hayati önem taşıyor."],
+["Candid", "samimi, içten", "KAN-did", "He gave a candid interview about his past mistakes.", "Geçmişteki hataları hakkında samimi bir röportaj verdi."],
+["Tenacious", "azimli, vazgeçmeyen", "tuh-NAY-shuhs", "Her tenacious attitude helped her win the championship.", "Azimli tutumu şampiyonluğu kazanmasına yardımcı oldu."],
+["Versatile", "çok yönlü", "VUR-suh-tuhl", "This versatile tool can be used for many different tasks.", "Bu çok yönlü alet birçok farklı iş için kullanılabilir."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

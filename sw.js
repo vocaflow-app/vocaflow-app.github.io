@@ -1,4 +1,4 @@
-const CACHE = "vocaflow-v15";
+const CACHE = "vocaflow-v16";
 const FILES = ["./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", e => {
   self.skipWaiting();

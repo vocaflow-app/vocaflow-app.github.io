@@ -1209,6 +1209,93 @@ function save() {
   renderProgress();
   renderLists();
 }
+function exportBackup() {
+  const payload = {
+    app: "VocaFlow",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    learned: [...learned],
+    srs: srsMap,
+    mistakes: [...mistakes],
+    sprintBest,
+    activity
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `vocaflow-yedek-${getDayKey()}.json`;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  $("backup-status").textContent = "Yedek dosyası indirildi.";
+}
+
+function importBackupFile(file) {
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(String(reader.result || "{}"));
+      if (!data || typeof data !== "object" || !Array.isArray(data.learned)) {
+        throw new Error("Geçersiz yedek formatı.");
+      }
+
+      const validWords = new Set(WORDS.map(w => w.english));
+      learned = new Set(data.learned.filter(x => validWords.has(x)));
+
+      const cleanSrs = {};
+      if (data.srs && typeof data.srs === "object") {
+        for (const [k, v] of Object.entries(data.srs)) {
+          if (validWords.has(k) && v && typeof v === "object") {
+            cleanSrs[k] = {
+              level: Math.min(4, Math.max(1, Number(v.level) || 1)),
+              nextReview: Number(v.nextReview) || Date.now()
+            };
+          }
+        }
+      }
+      srsMap = cleanSrs;
+
+      mistakes = new Set(
+        Array.isArray(data.mistakes) ? data.mistakes.filter(x => validWords.has(x)) : []
+      );
+
+      const bestVal = Number(data.sprintBest || 0);
+      if (Number.isFinite(bestVal) && bestVal >= 0) {
+        sprintBest = bestVal;
+        localStorage.setItem("vf-sprint-best", String(sprintBest));
+      }
+
+      if (data.activity && typeof data.activity === "object") {
+        activity = {
+          date: typeof data.activity.date === "string" ? data.activity.date : getDayKey(),
+          words: Array.isArray(data.activity.words)
+            ? data.activity.words.filter(x => validWords.has(x))
+            : [],
+          streak: Number.isFinite(data.activity.streak) ? data.activity.streak : 0,
+          lastStreakDate: typeof data.activity.lastStreakDate === "string" ? data.activity.lastStreakDate : ""
+        };
+        localStorage.setItem("vf-activity", JSON.stringify(activity));
+      }
+
+      save();
+      renderDaily();
+      renderDailyGoal();
+      updateSprintHud();
+      $("backup-status").textContent = `Yedek yüklendi: ${learned.size} öğrenilen kelime.`;
+    } catch {
+      $("backup-status").textContent = "Hata: Geçerli bir VocaFlow yedek (.json) dosyası seç.";
+    } finally {
+      $("import-backup").value = "";
+    }
+  };
+  reader.readAsText(file);
+}
+
+$("export-backup").onclick = exportBackup;
+$("import-backup").addEventListener("change", e => importBackupFile(e.target.files?.[0]));
 
 function renderDaily() {
   const w = WORDS[currentIndex()];

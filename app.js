@@ -998,7 +998,10 @@ const WORDS = [
 ["Scrupulous", "titiz, vicdanlı, dürüst", "SKROO-pyə-ləs", "Scientists must be scrupulous when recording data.", "Bilim insanları verileri kaydederken titiz olmalıdır."],
 ["Superfluous", "gereksiz, fazla, lüzumsuz", "soo-PUR-floo-əs", "Cut superfluous adjectives from your writing.", "Yazınızdan gereksiz sıfatları çıkarın."],
 ["Taciturn", "suskun, az konuşan", "TAS-i-turn", "The taciturn guard rarely spoke a word.", "Suskun nöbetçi nadiren tek kelime ederdi."],
-["Ubiquitous", "her yerde bulunan, yaygın", "yoo-BIK-wi-təs", "Coffee shops are ubiquitous in big cities.", "Büyük şehirlerde kahve dükkanları her yerdedir."]
+["Ubiquitous", "her yerde bulunan, yaygın", "yoo-BIK-wi-təs", "Coffee shops are ubiquitous in big cities.", "Büyük şehirlerde kahve dükkanları her yerdedir."],
+["Serendipity", "şans eseri güzel şeyler bulma yeteneği", "seh-ruhn-DIH-puh-tee", "Finding my lost keys in the jacket pocket was pure serendipity.", "Kaybettiğim anahtarları ceket cebinde bulmak tam anlamıyla şanstı."],
+["Resilient", "zorlukların üstesinden çabuk gelen, dirençli", "ri-ZIL-yuhnt", "Small businesses must remain resilient during economic downturns.", "Küçük işletmeler ekonomik durgunluklar sırasında dirençli kalmalıdır."],
+["Innovative", "yenilikçi, yaratıcı", "IH-nuh-vay-tiv", "The company launched an innovative marketing campaign this year.", "Şirket bu yıl yenilikçi bir pazarlama kampanyası başlattı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

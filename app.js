@@ -1019,7 +1019,17 @@ const WORDS = [
 ["Incentive", "teşvik, özendirici şey", "in-SEN-tiv", "Tax breaks provide a strong incentive for small businesses to grow.", "Vergi indirimleri, küçük işletmelerin büyümesi için güçlü bir teşvik sağlar."],
 ["Scarcity", "kıtlık, yokluk", "SKER-sə-ti", "Climate change is causing a severe scarcity of fresh water in the area.", "İklim değişikliği, bölgede ciddi bir tatlı su kıtlığına neden oluyor."],
 ["Stagnant", "durgun, ilerleme kaydetmeyen", "STAG-nənt", "The local economy has remained stagnant for the past three years.", "Yerel ekonomi son üç yıldır durgunlığını koruyor."],
-["Seamless", "kusursuz, kesintisiz", "SIHM-ləs", "The app offers a seamless shopping experience across all devices.", "Uygulama, tüm cihazlarda kusursuz bir alışveriş deneyimi sunuyor."]
+["Seamless", "kusursuz, kesintisiz", "SIHM-ləs", "The app offers a seamless shopping experience across all devices.", "Uygulama, tüm cihazlarda kusursuz bir alışveriş deneyimi sunuyor."],
+["Blueprint", "taslak, plan", "BLOOP-print", "We need a clear blueprint before starting the project.", "Projeye başlamadan önce net bir plana ihtiyacımız var."],
+["Momentum", "ivme, hız", "mo-MEN-təm", "The campaign is gaining momentum across the country.", "Kampanya ülke genelinde ivme kazanıyor."],
+["Bottleneck", "darboğaz, engelleme", "BOT-əl-nek", "Outdated software is creating a major bottleneck in our workflow.", "Modası geçmiş yazılım, iş akışımızda büyük bir darboğaz yaratıyor."],
+["Leverage", "gücünü kullanmak, kaldıraç", "LEV-ər-ij", "You should leverage your network to find new job opportunities.", "Yeni iş fırsatları bulmak için çevreni kullanmalısın."],
+["Benchmark", "kriter, kıstas", "BENCH-mahrk", "This company sets the benchmark for customer service.", "Bu şirket müşteri hizmetleri için bir kıstas oluşturuyor."],
+["Milestone", "dönüm noktası", "MAYLZ-tohn", "Releasing the new app update is a significant milestone for us.", "Yeni uygulama güncellemesini yayınlamak bizim için önemli bir dönüm noktasıdır."],
+["Overhaul", "baştan aşağı yenilemek", "OH-vər-hawl", "The management decided to overhaul the entire marketing strategy.", "Yönetim, tüm pazarlama stratejisini baştan aşağı yenilemeye karar verdi."],
+["Synergy", "sinerji, güç birliği", "SIN-ər-jhee", "Teamwork creates synergy that leads to better results.", "Takım çalışması daha iyi sonuçlar veren bir sinerji yaratır."],
+["Trajectory", "izlenen yörünge, gidişat", "trə-JEK-tə-ree", "The company is on a positive growth trajectory this year.", "Şirket bu yıl olumlu bir büyüme gidişatına sahip."],
+["Friction", "sürtüşme, anlaşmazlık", "FRIK-shən", "There was some friction between the two departments.", "İki departman arasında biraz sürtüşme vardı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

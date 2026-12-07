@@ -1182,6 +1182,8 @@ function recordSrsResult(english, isCorrect) {
       nextReview: Date.now() + SRS_INTERVALS_MS[nextLevel - 1]
     };
     mistakes.delete(english);
+   recordDailyActivity(english);
+
   } else {
     srsMap[english] = {
       level: 1,
@@ -1700,6 +1702,8 @@ $("learn-btn").onclick = () => {
   const w = WORDS[currentIndex()];
   learned.add(w.english);
   if (!srsMap[w.english]) {
+   recordDailyActivity(english);
+
     srsMap[w.english] = { level: 1, nextReview: Date.now() + SRS_INTERVALS_MS[0] };
   }
   save();
@@ -1715,6 +1719,9 @@ $("review-mistakes-btn").onclick = () => {
   document.querySelector('.nav-item[data-tab="quiz"]')?.click();
   setQuizMode("mistakes");
 };
+
+renderDailyGoal();
+
 
 renderDaily();
 renderProgress();

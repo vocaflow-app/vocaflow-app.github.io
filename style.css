@@ -268,3 +268,39 @@
   background: #493228;
   color: #ffd1a6;
 }
+.mode-tab-wide {
+  grid-column: 1 / -1;
+}
+
+.write-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.write-input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 13px;
+  border: 1px solid #493c61;
+  background: #171326;
+  color: var(--white);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.write-input.correct {
+  border-color: #4eaa7e;
+  background: #1e4938;
+}
+
+.write-input.wrong {
+  border-color: #b66b8b;
+  background: #522d42;
+}
+
+.write-submit-btn {
+  margin-top: 0;
+}
+

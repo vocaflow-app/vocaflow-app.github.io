@@ -1523,11 +1523,18 @@ function setQuizMode(mode) {
     $("sprint-start").classList.add("hidden");
     $("sprint-summary").classList.add("hidden");
     newQuiz();
-  } else if (mode === "mistakes") {
+    } else if (mode === "mistakes") {
     $("quiz-subtitle").textContent = "Yanlış yaptığın kelimeleri tekrar ederek temizle.";
     $("sprint-start").classList.add("hidden");
     $("sprint-summary").classList.add("hidden");
     newQuiz();
+  } else if (mode === "write") {
+    $("quiz-subtitle").textContent = "Türkçe anlamından İngilizce kelimeyi yazarak hatırla.";
+    $("sprint-start").classList.add("hidden");
+    $("sprint-summary").classList.add("hidden");
+    newQuiz();
+  } else {
+
   } else {
     $("quiz-subtitle").textContent = "Zamana karşı hızlı kelime ve bağlam testi.";
     renderSprintIdle();

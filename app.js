@@ -1009,7 +1009,17 @@ const WORDS = [
 ["Pivotal", "çok önemli, hayati", "PIH-vuh-tuhl", "This meeting is pivotal for the future of our company.", "Bu toplantı şirketimizin geleceği için hayati önem taşıyor."],
 ["Candid", "samimi, içten", "KAN-did", "He gave a candid interview about his past mistakes.", "Geçmişteki hataları hakkında samimi bir röportaj verdi."],
 ["Tenacious", "azimli, vazgeçmeyen", "tuh-NAY-shuhs", "Her tenacious attitude helped her win the championship.", "Azimli tutumu şampiyonluğu kazanmasına yardımcı oldu."],
-["Versatile", "çok yönlü", "VUR-suh-tuhl", "This versatile tool can be used for many different tasks.", "Bu çok yönlü alet birçok farklı iş için kullanılabilir."]
+["Versatile", "çok yönlü", "VUR-suh-tuhl", "This versatile tool can be used for many different tasks.", "Bu çok yönlü alet birçok farklı iş için kullanılabilir."],
+["Pioneering", "öncü, çığır açan", "PAI-ə-nir-ing", "The company is known for its pioneering research in renewable energy.", "Şirket, yenilenebilir enerji alanındaki çığır açan araştırmalarıyla bilinmektedir."],
+["Pragmatism", "faydacılık, pratik yaklaşım", "PRAG-mə-ti-zəm", "Her political pragmatism helped resolve the long-standing dispute.", "Onun politikadaki faydacı yaklaşımı uzun süredir devam eden anlaşmazlığın çözülmesine yardımcı oldu."],
+["Lucrative", "karlı, kazançlı", "LU-krə-tiv", "He left his secure job to start a highly lucrative tech business.", "Oldukça kazançlı bir teknoloji şirketi kurmak için güvenli işinden ayrıldı."],
+["Holistic", "bütüncül", "hō-LIS-tik", "The doctor takes a holistic approach to patient health and wellness.", "Doktor, hastanın sağlığı ve zindeliği için bütüncül bir yaklaşım benimser."],
+["Meticulously", "titizlikle, özenle", "mə-TI-kyə-ləs-lē", "Every detail of the event was meticulously planned by the team.", "Etkinliğin her detayı ekip tarafından titizlikle planlandı."],
+["Autonomous", "özerk, bağımsız", "ɔ-Tɑ-nə-məs", "The region gained autonomous status after years of negotiation.", "Bölge, yıllar süren müzakerelerin ardından özerk statü kazandı."],
+["Incentive", "teşvik, özendirici şey", "in-SEN-tiv", "Tax breaks provide a strong incentive for small businesses to grow.", "Vergi indirimleri, küçük işletmelerin büyümesi için güçlü bir teşvik sağlar."],
+["Scarcity", "kıtlık, yokluk", "SKER-sə-ti", "Climate change is causing a severe scarcity of fresh water in the area.", "İklim değişikliği, bölgede ciddi bir tatlı su kıtlığına neden oluyor."],
+["Stagnant", "durgun, ilerleme kaydetmeyen", "STAG-nənt", "The local economy has remained stagnant for the past three years.", "Yerel ekonomi son üç yıldır durgunlığını koruyor."],
+["Seamless", "kusursuz, kesintisiz", "SIHM-ləs", "The app offers a seamless shopping experience across all devices.", "Uygulama, tüm cihazlarda kusursuz bir alışveriş deneyimi sunuyor."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

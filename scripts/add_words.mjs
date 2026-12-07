@@ -8,7 +8,7 @@ if (!API_KEY) {
 
 const APP_PATH = "app.js";
 const SW_PATH = "sw.js";
-const WORDS_PER_RUN = 7;
+const WORDS_PER_RUN = 10;
 
 const appSrc = fs.readFileSync(APP_PATH, "utf8");
 const existing = new Set();

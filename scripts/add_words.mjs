@@ -28,38 +28,47 @@ Kurallar:
 5. "translation": Örnek cümlenin doğal Türkçe çevirisi.`;
 
 const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(API_KEY)}`;
-
-
-const res = await fetch(url, {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({
-    contents: [{ parts: [{ text: prompt }] }],
-    generationConfig: {
-      temperature: 0.9,
-      responseMimeType: "application/json",
-      responseSchema: {
-        type: "ARRAY",
-        items: {
-          type: "OBJECT",
-          properties: {
-            english: { type: "STRING" },
-            meaning: { type: "STRING" },
-            pronunciation: { type: "STRING" },
-            example: { type: "STRING" },
-            translation: { type: "STRING" }
-          },
-          required: ["english", "meaning", "pronunciation", "example", "translation"]
-        }
+const payload = JSON.stringify({
+  contents: [{ parts: [{ text: prompt }] }],
+  generationConfig: {
+    temperature: 0.9,
+    responseMimeType: "application/json",
+    responseSchema: {
+      type: "ARRAY",
+      items: {
+        type: "OBJECT",
+        properties: {
+          english: { type: "STRING" },
+          meaning: { type: "STRING" },
+          pronunciation: { type: "STRING" },
+          example: { type: "STRING" },
+          translation: { type: "STRING" }
+        },
+        required: ["english", "meaning", "pronunciation", "example", "translation"]
       }
     }
-  })
+  }
 });
 
-if (!res.ok) {
-  const errText = await res.text();
+let res = null;
+let errText = "";
+for (let attempt = 1; attempt <= 3; attempt++) {
+  res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: payload
+  });
+  if (res.ok) break;
+  errText = await res.text();
+  if ((res.status === 503 || res.status === 429) && attempt < 3) {
+    console.log(`API ${res.status}, retrying in ${attempt * 5}s...`);
+    await new Promise(r => setTimeout(r, attempt * 5000));
+    continue;
+  }
   throw new Error(`Gemini API error ${res.status}: ${errText}`);
 }
+
+
 
 const data = await res.json();
 const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "[]";

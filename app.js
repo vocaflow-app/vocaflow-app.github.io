@@ -1107,7 +1107,25 @@ const WORDS = [
 ["Usurp", "gasp etmek, hakkı olmadan ele geçirmek", "yoo-SURP", "The rebel leader tried to usurp the throne.", "Asi lider tahtı gasp etmeye çalıştı."],
 ["Vague", "belirsiz, net olmayan", "VAYG", "His explanation was too vague to be useful.", "Açıklaması faydalı olmak için çok belirsizdi."],
 ["Warrant", "garanti etmek, haklı çıkarmak", "WOR-uhnt", "This simple problem does not warrant such a big fuss.", "Bu basit sorun böyle büyük bir telaşı haklı çıkarmaz."],
-["Yield", "verim, ürün vermek, teslim olmak", "YEELD", "The fertile soil yields a rich harvest every year.", "Verimli toprak her yıl bol ürün verir."]
+["Yield", "verim, ürün vermek, teslim olmak", "YEELD", "The fertile soil yields a rich harvest every year.", "Verimli toprak her yıl bol ürün verir."],
+["Beacon", "deniz feneri, yol gösteren ışık", "BEE-kuhn", "The lighthouse serves as a beacon for ships in the dark.", "Deniz feneri karanlıktaki gemiler için bir rehber ışık görevi görür."],
+["Diligence", "çalışkanlık, özen", "DIL-i-juhns", "With great diligence, he completed the complex project.", "Büyük bir özenle karmaşık projeyi tamamladı."],
+["Foster", "teşvik etmek, geliştirmek", "FOS-ter", "The teacher tried to foster creativity in the classroom.", "Öğretmen sınıfta yaratıcılığı teşvik etmeye çalıştı."],
+["Harmony", "uyum, ahenk", "HAHR-muh-nee", "They lived together in peace and harmony.", "Barış ve uyum içinde birlikte yaşadılar."],
+["Initiative", "girişim, inisiyatif", "ih-NISH-uh-tiv", "She took the initiative to organize the charity event.", "Hayır kurumunun etkinliğini organize etmek için inisiyatif aldı."],
+["Novice", "acemi, yeni başlayan", "NOV-is", "This yoga class is suitable for both novices and experts.", "Bu yoga dersi hem acemiler hem de uzmanlar için uygundur."],
+["Serene", "huzurlu, sakin", "suh-REEN", "The lake surface was completely serene this morning.", "Bu sabah gölün yüzeyi tamamen sakindi."],
+["Ample", "bol, yeterli", "AM-puhl", "We have ample time to catch the train.", "Treni yakalamak için bolca vaktimiz var."],
+["Brisk", "canlı, dinamik, hızlı", "BRISK", "We took a brisk walk in the morning air.", "Sabah havasında tempolu bir yürüyüş yaptık."],
+["Cynical", "alaycı, kuşkucu", "SIN-i-kuhl", "He has a cynical view of politics.", "Siyasete karşı alaycı bir bakış açısı var."],
+["Adept", "usta, ehil", "uh-DEPT", "She is adept at handling difficult customers.", "O, zor müşterilerle başa çıkmada usta."],
+["Commend", "övgüyle bahsetmek, takdir etmek", "kuh-MEND", "The boss commended her for her hard work.", "Patron onu sıkı çalışmasından ötürü takdir etti."],
+["Jovial", "neşe dolu, şen", "JOH-vee-uhl", "He was in a jovial mood at the party.", "Partide neşe dolu bir ruh halindeydi."],
+["Jocular", "şakacı, neşeli", "JOK-yuh-ler", "His jocular tone kept everyone relaxed.", "Şakacı tonu herkesin rahat hissetmesini sağladı."],
+["Nadir", "en dip nokta, en alt seviye", "NAY-dir", "Losing his job was the nadir of his career.", "İşini kaybetmek kariyerinin en dip noktasıydı."],
+["Paucity", "kıtlık, yokluk", "PAW-si-tee", "There was a paucity of reliable data on the subject.", "Konuyla ilgili güvenilir veri kıtlığı vardı."],
+["Vacillate", "kararsız kalmak, gidip gelmek", "VAS-uh-layt", "She continued to vacillate between the two career choices.", "İki kariyer seçeneği arasında kararsız kalmaya devam etti."],
+["Verbose", "uzun uzadıya, sözü uzatan", "ver-BOHS", "His verbose explanation confused the audience.", "Uzun uzadıya yaptığı açıklama dinleyicilerin kafasını karıştırdı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

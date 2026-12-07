@@ -1001,7 +1001,11 @@ const WORDS = [
 ["Ubiquitous", "her yerde bulunan, yaygın", "yoo-BIK-wi-təs", "Coffee shops are ubiquitous in big cities.", "Büyük şehirlerde kahve dükkanları her yerdedir."],
 ["Serendipity", "şans eseri güzel şeyler bulma yeteneği", "seh-ruhn-DIH-puh-tee", "Finding my lost keys in the jacket pocket was pure serendipity.", "Kaybettiğim anahtarları ceket cebinde bulmak tam anlamıyla şanstı."],
 ["Resilient", "zorlukların üstesinden çabuk gelen, dirençli", "ri-ZIL-yuhnt", "Small businesses must remain resilient during economic downturns.", "Küçük işletmeler ekonomik durgunluklar sırasında dirençli kalmalıdır."],
-["Innovative", "yenilikçi, yaratıcı", "IH-nuh-vay-tiv", "The company launched an innovative marketing campaign this year.", "Şirket bu yıl yenilikçi bir pazarlama kampanyası başlattı."]
+["Innovative", "yenilikçi, yaratıcı", "IH-nuh-vay-tiv", "The company launched an innovative marketing campaign this year.", "Şirket bu yıl yenilikçi bir pazarlama kampanyası başlattı."],
+["Mellifluous", "kulağa hoş gelen, tatlı sesli", "muh-LI-floo-uhs", "She has a mellifluous voice that instantly calms the audience.", "Dinleyicileri anında sakinleştiren kulağa hoş gelen bir sesi var."],
+["Vibrant", "canlı, hareketli, rengarenk", "VAI-bruhnt", "The city center is vibrant with street musicians and cafes.", "Şehir merkezi sokak müzisyenleri ve kafelerle canlı."],
+["Eloquent", "güzel konuşan, ifade gücü yüksek", "E-luh-kwuhnt", "His eloquent speech inspired everyone in the conference room.", "Onun etkileyici konuşması toplantı odasındaki herkese ilham verdi."],
+["Resilience", "dayanıklılık, zorlukların üstesinden gelme yeteneği", "ri-ZI-lyuhns", "Her resilience during the crisis truly amazed all her colleagues.", "Kriz sırasındaki dayanıklılığı gerçekten tüm meslektaşlarını şaşırttı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

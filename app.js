@@ -1047,6 +1047,82 @@ let sprintWrong = 0;
 let sprintStreak = 0;
 let sprintMaxStreak = 0;
 let sprintBest = getSprintBest();
+const DAILY_GOAL = 5;
+
+function getDayKey(date = new Date()) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, "0");
+  const d = String(date.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+function getYesterdayKey() {
+  const dt = new Date();
+  dt.setDate(dt.getDate() - 1);
+  return getDayKey(dt);
+}
+
+const getActivity = () => {
+  try {
+    const raw = JSON.parse(localStorage.getItem("vf-activity") || "{}");
+    return {
+      date: typeof raw.date === "string" ? raw.date : getDayKey(),
+      words: Array.isArray(raw.words) ? raw.words : [],
+      streak: Number.isFinite(raw.streak) ? raw.streak : 0,
+      lastStreakDate: typeof raw.lastStreakDate === "string" ? raw.lastStreakDate : ""
+    };
+  } catch {
+    return { date: getDayKey(), words: [], streak: 0, lastStreakDate: "" };
+  }
+};
+
+let activity = getActivity();
+
+function syncActivityDay() {
+  const today = getDayKey();
+  if (activity.date !== today) {
+    activity.date = today;
+    activity.words = [];
+    localStorage.setItem("vf-activity", JSON.stringify(activity));
+  }
+}
+
+function recordDailyActivity(english) {
+  syncActivityDay();
+  const today = getDayKey();
+  if (english && !activity.words.includes(english)) {
+    activity.words.push(english);
+  }
+  if (activity.words.length >= DAILY_GOAL && activity.lastStreakDate !== today) {
+    activity.streak = activity.lastStreakDate === getYesterdayKey() ? activity.streak + 1 : 1;
+    activity.lastStreakDate = today;
+  }
+  localStorage.setItem("vf-activity", JSON.stringify(activity));
+  renderDailyGoal();
+}
+
+function renderDailyGoal() {
+  syncActivityDay();
+  const today = getDayKey();
+  const yesterday = getYesterdayKey();
+  const count = activity.words.length;
+  const shownStreak =
+    activity.lastStreakDate === today || activity.lastStreakDate === yesterday ? activity.streak : 0;
+
+  const textEl = $("daily-goal-text");
+  const barEl = $("daily-goal-bar");
+  const streakEl = $("daily-streak-pill");
+  const cardEl = $("daily-goal-card");
+  if (!textEl || !barEl || !streakEl || !cardEl) return;
+
+  textEl.textContent = count >= DAILY_GOAL
+    ? `${count} / ${DAILY_GOAL} kelime • Hedef tamam!`
+    : `${count} / ${DAILY_GOAL} farklı kelime`;
+  barEl.style.width = `${Math.min(100, (count / DAILY_GOAL) * 100)}%`;
+  streakEl.textContent = `🔥 ${shownStreak} gün seri`;
+  cardEl.classList.toggle("done", count >= DAILY_GOAL);
+}
+
 
 const $ = id => document.getElementById(id);
 

@@ -1032,7 +1032,13 @@ const WORDS = [
 ["Friction", "sürtüşme, anlaşmazlık", "FRIK-shən", "There was some friction between the two departments.", "İki departman arasında biraz sürtüşme vardı."],
 ["Empathy", "empati, duygudaşlık", "EM-puh-thee", "A good leader must show empathy towards the team.", "İyi bir lider ekibine karşı empati göstermelidir."],
 ["Autonomy", "özerklik, bağımsızlık", "aw-TAH-nuh-mee", "Employees appreciate having autonomy in their projects.", "Çalışanlar projelerinde özerkliğe sahip olmaktan memnuniyet duyarlar."],
-["Quintessential", "en tipik, özünü yansıtan, mükemmel örnek", "kwin-tuh-SEN-shuhl", "He is the quintessential British gentleman.", "O, en tipik İngiliz beyefendisidir."]
+["Quintessential", "en tipik, özünü yansıtan, mükemmel örnek", "kwin-tuh-SEN-shuhl", "He is the quintessential British gentleman.", "O, en tipik İngiliz beyefendisidir."],
+["Radical", "köklü, radikal, uç", "RA-di-kəl", "The company decided to make radical changes in its management structure.", "Şirket, yönetim yapısında köklü değişiklikler yapmaya karar verdi."],
+["Transient", "geçici, kısa süreli", "TRAN-shənt", "Many tourists experience only a transient feeling of connection to the local culture.", "Birçok turist, yerel kültürle yalnızca geçici bir bağ hissi deneyimler."],
+["Scrutiny", "dikkatli inceleme, denetim", "SKROO-tə-ni", "The new financial report is under close scrutiny by the board.", "Yeni finansal rapor, yönetim kurulu tarafından yakından inceleniyor."],
+["Cohesive", "uyumlu, tutarlı", "ko-HE-siv", "The team worked hard to create a cohesive marketing campaign.", "Ekip, uyumlu bir pazarlama kampanyası oluşturmak için çok çalıştı."],
+["Eminent", "seçkin, tanınmış, ünü yüksek", "EM-ə-nənt", "An eminent scientist gave a fascinating lecture on astronomy.", "Seçkin bir bilim insanı astronomi üzerine büyüleyici bir konferans verdi."],
+["Impartial", "tarafsız, yansız", "im-PAR-shəl", "A judge must remain impartial throughout the entire trial.", "Bir hakim, tüm duruşma boyunca tarafsız kalmalıdır."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

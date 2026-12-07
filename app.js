@@ -1125,7 +1125,17 @@ const WORDS = [
 ["Nadir", "en dip nokta, en alt seviye", "NAY-dir", "Losing his job was the nadir of his career.", "İşini kaybetmek kariyerinin en dip noktasıydı."],
 ["Paucity", "kıtlık, yokluk", "PAW-si-tee", "There was a paucity of reliable data on the subject.", "Konuyla ilgili güvenilir veri kıtlığı vardı."],
 ["Vacillate", "kararsız kalmak, gidip gelmek", "VAS-uh-layt", "She continued to vacillate between the two career choices.", "İki kariyer seçeneği arasında kararsız kalmaya devam etti."],
-["Verbose", "uzun uzadıya, sözü uzatan", "ver-BOHS", "His verbose explanation confused the audience.", "Uzun uzadıya yaptığı açıklama dinleyicilerin kafasını karıştırdı."]
+["Verbose", "uzun uzadıya, sözü uzatan", "ver-BOHS", "His verbose explanation confused the audience.", "Uzun uzadıya yaptığı açıklama dinleyicilerin kafasını karıştırdı."],
+["Bustle", "telaş, hareketlilik", "BUS-əl", "She loves the daily bustle of the city.", "Şehrin günlük hareketliliğini seviyor."],
+["Optimize", "en verimli hale getirmek", "OP-tə-mīz", "We need to optimize our workflow to save time.", "Zaman kazanmak için iş akışımızı optimize etmeliyiz."],
+["Placid", "sakin, huzurlu", "PLAS-id", "The lake was placid in the early morning.", "Göl sabahın erken saatlerinde pek sakindi."],
+["Radiant", "ışıltılı, neşe saçan", "RĀ-dee-ənt", "She looked radiant on her wedding day.", "Düğün gününde etrafa neşe saçıyordu."],
+["Dilapidated", "harabe, döküntü", "də-LAP-ə-dāt-id", "They bought a dilapidated house to renovate.", "Renove etmek için harabe bir ev satın aldılar."],
+["Harmonious", "uyumlu, ahenkli", "hahr-MOH-nee-əs", "The team worked in a harmonious environment.", "Ekip uyumlu bir ortamda çalıştı."],
+["Astute", "kurnaz, zeki, kavrayışlı", "ə-STOOT", "He made an astute observation about the market.", "Piyasa hakkında kavrayışlı bir gözlemde bulundu."],
+["Candlelight", "mum ışığı", "KAN-dəl-līt", "They had a romantic candlelight dinner.", "Romantik bir mum ışığında akşam yemeği yediler."],
+["Abhor", "tiksinmek, nefret etmek", "ab-HOR", "I abhor violence in any form.", "Şiddetin her türlüsünden tiksinirim."],
+["Anomalous", "anormal, kural dışı", "ə-NOM-ə-ləs", "The test results showed an anomalous pattern.", "Test sonuçları anormal bir örüntü gösterdi."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

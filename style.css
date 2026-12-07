@@ -50,4 +50,125 @@
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.14);
 }
+.mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.mode-tab {
+  border: 1px solid #493c61;
+  background: #1b152b;
+  color: var(--muted);
+  border-radius: 12px;
+  padding: 10px 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.mode-tab.active {
+  background: linear-gradient(110deg, #c4adff, #9c7be7);
+  border-color: transparent;
+  color: #171126;
+}
+
+.sprint-hud {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.sprint-pill {
+  flex: 1;
+  min-width: 92px;
+  text-align: center;
+  padding: 9px 10px;
+  border-radius: 12px;
+  background: #211a35;
+  border: 1px solid #3f3358;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.sprint-pill b {
+  color: var(--white);
+}
+
+.sprint-pill.danger {
+  border-color: #b66b8b;
+  background: #3b1f31;
+  color: #ffd7e6;
+}
+
+.quiz-word-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.quiz-word-row .quiz-word {
+  margin-top: 0;
+  min-width: 0;
+  word-break: break-word;
+}
+
+.cloze-box {
+  margin: 14px 0 8px;
+  padding: 14px;
+  border-radius: 14px;
+  background: #171326;
+  border: 1px solid #3b3051;
+}
+
+.cloze-sentence {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.cloze-blank {
+  display: inline-block;
+  min-width: 72px;
+  padding: 0 6px;
+  border-bottom: 2px solid var(--purple);
+  color: var(--purple);
+  text-align: center;
+  font-weight: 800;
+}
+
+.cloze-hint {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.sprint-summary {
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #171326;
+  border: 1px solid #493c61;
+  text-align: center;
+}
+
+.sprint-summary h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: var(--purple);
+}
+
+.sprint-summary p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
 

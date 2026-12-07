@@ -42,18 +42,58 @@
         <div id="word-list" class="word-list"></div>
       </section>
 
-      <section id="quiz" class="screen">
-        <div class="screen-heading"><div class="section-kicker">DAILY PRACTICE</div><h1>Kendini dene</h1><p>Doğru Türkçe anlamı bul.</p></div>
+            <section id="quiz" class="screen">
+        <div class="screen-heading">
+          <div class="section-kicker">DAILY PRACTICE</div>
+          <h1>Kendini dene</h1>
+          <p id="quiz-subtitle">Doğru Türkçe anlamı bul.</p>
+        </div>
+
+        <div class="mode-tabs" role="tablist" aria-label="Öğrenme modları">
+          <button type="button" class="mode-tab active" data-mode="classic" role="tab" aria-selected="true">Klasik</button>
+          <button type="button" class="mode-tab" data-mode="cloze" role="tab" aria-selected="false">Bağlamda Tamamla</button>
+          <button type="button" class="mode-tab" data-mode="sprint" role="tab" aria-selected="false">60 sn Sprint</button>
+        </div>
+
+        <div id="sprint-hud" class="sprint-hud hidden">
+          <div class="sprint-pill" id="sprint-time-pill">⏱ <b id="sprint-time">60</b> sn</div>
+          <div class="sprint-pill">🔥 Seri: <b id="sprint-streak">0</b></div>
+          <div class="sprint-pill">★ En iyi: <b id="sprint-best">0</b></div>
+        </div>
+
         <article class="quiz-card">
-          <div class="quiz-meta">KELİME TESTİ <span id="quiz-number">01</span></div>
-          <div class="quiz-word" id="quiz-word">Achieve</div>
-          <p class="quiz-question">Bu kelimenin Türkçe anlamı nedir?</p>
+          <div class="quiz-meta">
+            <span id="quiz-mode-label">KELİME TESTİ</span>
+            <span id="quiz-number">01</span>
+          </div>
+
+          <div class="quiz-word-row">
+            <div class="quiz-word" id="quiz-word">Achieve</div>
+            <button type="button" class="sound-btn" id="speak-quiz" aria-label="Soruyu seslendir">🔊</button>
+          </div>
+
+          <div id="cloze-box" class="cloze-box hidden">
+            <p id="cloze-sentence" class="cloze-sentence"></p>
+            <p id="cloze-hint" class="cloze-hint"></p>
+          </div>
+
+          <p class="quiz-question" id="quiz-question">Bu kelimenin Türkçe anlamı nedir?</p>
           <div id="quiz-options" class="options"></div>
           <div id="quiz-feedback" class="feedback"></div>
-          <button class="primary-btn hidden" id="next-question">Sonraki soru →</button>
+
+          <div id="sprint-summary" class="sprint-summary hidden">
+            <h3>Süre doldu!</h3>
+            <p id="sprint-summary-text"></p>
+            <button type="button" class="primary-btn" id="sprint-restart">Tekrar 60 sn Sprint başlat</button>
+          </div>
+
+          <button type="button" class="primary-btn hidden" id="next-question">Sonraki soru →</button>
+          <button type="button" class="primary-btn hidden" id="sprint-start">60 sn Sprint'i Başlat</button>
         </article>
+
         <div class="score-line">Doğru cevap: <b id="score">0</b></div>
       </section>
+
 
       <section id="review" class="screen">
         <div class="screen-heading"><div class="section-kicker">YOUR COLLECTION</div><h1>Tekrar zamanı</h1><p>Öğrendiğin kelimeleri yeniden gözden geçir.</p></div>

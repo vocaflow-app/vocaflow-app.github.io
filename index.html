@@ -126,6 +126,19 @@
         <button type="button" class="primary-btn review-mistakes-btn hidden" id="review-mistakes-btn">Hatalarımı Çalış (0)</button>
         <div id="review-list" class="word-list"></div>
         <div id="empty-review" class="empty-state">Henüz tekrar listende kelime yok.<br>Ana sayfadan kelimeleri öğrendim olarak işaretleyebilirsin.</div>
+                <div class="backup-card">
+          <div class="backup-head">
+            <b>İlerleme yedeği</b>
+            <small>Öğrendiklerin, SRS seviyelerin ve serin tek dosyada saklanır.</small>
+          </div>
+          <div class="backup-actions">
+            <button type="button" class="backup-btn" id="export-backup">⬇ Yedeği İndir (.json)</button>
+            <label class="backup-btn secondary" for="import-backup">⬆ Yedek Yükle</label>
+            <input type="file" id="import-backup" accept=".json,application/json" class="hidden">
+          </div>
+          <div id="backup-status" class="backup-status"></div>
+        </div>
+
       </section>
     </main>
 

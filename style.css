@@ -206,6 +206,65 @@
 }
 
 .icon-btn.retry {
+  .goal-card {
+  margin-top: 16px;
+  padding: 15px 16px;
+  border-radius: 18px;
+  background: #211a35;
+  border: 1px solid #3b3051;
+}
+
+.goal-card.done {
+  border-color: #4eaa7e;
+  background: linear-gradient(145deg, #1d3930 0%, #211a35 100%);
+}
+
+.goal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.goal-top b {
+  display: block;
+  font-size: 13px;
+}
+
+.goal-top span#daily-goal-text {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.streak-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #32264b;
+  border: 1px solid #5b4b7a;
+  color: #ffd9a8;
+  white-space: nowrap;
+}
+
+.goal-track {
+  height: 7px;
+  border-radius: 9px;
+  background: #302744;
+  overflow: hidden;
+}
+
+.goal-track div {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #77d6a5, #b69cff);
+  border-radius: 9px;
+  transition: width 0.3s;
+}
+
   background: #493228;
   color: #ffd1a6;
 }

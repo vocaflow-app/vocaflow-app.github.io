@@ -1038,7 +1038,13 @@ const WORDS = [
 ["Scrutiny", "dikkatli inceleme, denetim", "SKROO-tə-ni", "The new financial report is under close scrutiny by the board.", "Yeni finansal rapor, yönetim kurulu tarafından yakından inceleniyor."],
 ["Cohesive", "uyumlu, tutarlı", "ko-HE-siv", "The team worked hard to create a cohesive marketing campaign.", "Ekip, uyumlu bir pazarlama kampanyası oluşturmak için çok çalıştı."],
 ["Eminent", "seçkin, tanınmış, ünü yüksek", "EM-ə-nənt", "An eminent scientist gave a fascinating lecture on astronomy.", "Seçkin bir bilim insanı astronomi üzerine büyüleyici bir konferans verdi."],
-["Impartial", "tarafsız, yansız", "im-PAR-shəl", "A judge must remain impartial throughout the entire trial.", "Bir hakim, tüm duruşma boyunca tarafsız kalmalıdır."]
+["Impartial", "tarafsız, yansız", "im-PAR-shəl", "A judge must remain impartial throughout the entire trial.", "Bir hakim, tüm duruşma boyunca tarafsız kalmalıdır."],
+["Ambivalent", "kararsız, çelişkili duygular içinde olan", "am-BIV-uh-luhnt", "She felt ambivalent about the job offer.", "İş teklifi konusunda kararsız hissediyordu."],
+["Gargantuan", "devasa, çok büyük", "gahr-GAN-choo-un", "They faced a gargantuan task to rebuild the city.", "Şehri yeniden inşa etmek için devasa bir görevle karşı karşıya kaldılar."],
+["Labyrinth", "labirent, karmaşık yapı", "LAB-uh-rinth", "We got lost in the labyrinth of old streets.", "Eski sokakların labirentinde kaybolduk."],
+["Quaint", "şirin, nostaljik ve hoş", "kwaynt", "They stayed in a quaint little village in the mountains.", "Dağlarda şirin küçük bir köyde kaldılar."],
+["Tangible", "somut, elle tutulur", "TAN-juh-buhl", "We need tangible results by the end of the month.", "Ay sonuna kadar somut sonuçlara ihtiyacımız var."],
+["Zeal", "şevk, coşku, gayret", "zeel", "She approached her new project with great zeal.", "Yeni projesine büyük bir şevkle yaklaştı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

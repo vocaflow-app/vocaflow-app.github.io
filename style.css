@@ -303,4 +303,61 @@
 .write-submit-btn {
   margin-top: 0;
 }
+.backup-card {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid #382e4c;
+}
+
+.backup-head b {
+  display: block;
+  font-size: 13px;
+}
+
+.backup-head small {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.backup-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.backup-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: linear-gradient(110deg, #c4adff, #9c7be7);
+  color: #171126;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+
+.backup-btn.secondary {
+  background: #171326;
+  border-color: #493c61;
+  color: var(--white);
+}
+
+.backup-status {
+  margin-top: 8px;
+  font-size: 12px;
+  min-height: 16px;
+  color: var(--purple);
+}
+
 

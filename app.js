@@ -1142,7 +1142,14 @@ const WORDS = [
 ["Sanitation", "sağlık koşulları, hijyen", "san-i-TAY-shuhn", "Proper sanitation prevents the spread of dangerous infections.", "Uygun hijyen koşulları tehlikeli enfeksiyonların yayılmasını önler."],
 ["Etiology", "hastalıkların kökeni bilimi", "ee-tee-OL-uh-jee", "Researchers are still studying the etiology of this rare syndrome.", "Araştırmacılar hala bu nadir sendromun kökenini inceliyorlar."],
 ["Somnolence", "aşırı uyku hali, uykululuk", "SOM-nuh-luhns", "Daytime somnolence can be a sign of poor sleep quality.", "Gündüz aşırı uyku hali kötü uyku kalitesinin bir göstergesi olabilir."],
-["Vulnerability", "savunmasızlık, kırılganlık", "vuhl-ner-uh-BIL-i-tee", "Stress increases the psychological vulnerability of individuals.", "Stres, bireylerin psikolojik savunmasızlığını artırır."]
+["Vulnerability", "savunmasızlık, kırılganlık", "vuhl-ner-uh-BIL-i-tee", "Stress increases the psychological vulnerability of individuals.", "Stres, bireylerin psikolojik savunmasızlığını artırır."],
+["Justify", "haklı çıkarmak, doğrulamak", "JUS-tuh-fy", "He tried to justify his actions by blaming the weather.", "Harekete geçişini havayı suçlayarak haklı çıkarmaya çalıştı."],
+["Kudos", "tebrik, övgü", "KOO-doz", "Kudos to the entire team for finishing the project on time.", "Projeyi zamanında bitiren tüm ekibe tebrikler."],
+["Negotiate", "müzakere etmek, anlaşmaya çalışmak", "nuh-GO-shee-ayt", "We need to negotiate a better price with the supplier.", "Tedarikçiyle daha iyi bir fiyat konusunda müzakere etmeliyiz."],
+["Knack", "beceri, yetenek", "nak", "She has a special knack for remembering people's names.", "İnsanların isimlerini hatırda tutma konusunda özel bir yeteneği var."],
+["Junction", "kavşak, birleşim noktası", "JUNK-shun", "Turn left at the next traffic junction.", "Bir sonraki trafik kavşağından sola dönün."],
+["Knit", "örmek", "nit", "My grandmother likes to knit warm sweaters for winter.", "Büyükannem kış için sıcak kazaklar örmeyi sever."],
+["Neutralize", "etkisiz hale getirmek", "NOO-truh-lyz", "They took steps to neutralize the potential threat.", "Olası tehdidi etkisiz hale getirmek için adımlar attılar."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

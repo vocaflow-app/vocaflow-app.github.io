@@ -1205,7 +1205,14 @@ const WORDS = [
 ["Unabridged", "kısaltılmamış", "un-uh-BRIJD", "She prefers reading unabridged classical novels.", "O, kısaltılmamış klasik romanları okumayı tercih eder."],
 ["Monologue", "tek kişilik konuşma, monolog", "MON-uh-log", "The dramatic monologue in the third act was unforgettable.", "Üçüncü perdedeki dramatik monolog unutulmazdı."],
 ["Utopian", "ütopik", "yoo-TOH-pee-un", "The novel describes a utopian society governed by artists.", "Roman, sanatçılar tarafından yönetilen ütopik bir toplumu anlatır."],
-["Elegance", "zariflik, zarafet", "EL-i-gans", "Her writing style is known for its remarkable elegance.", "Yazı tarzı olağanüstü zarafetiyle tanınır."]
+["Elegance", "zariflik, zarafet", "EL-i-gans", "Her writing style is known for its remarkable elegance.", "Yazı tarzı olağanüstü zarafetiyle tanınır."],
+["Cybersecurity", "Siber güvenlik", "sahy-ber-si-kyur-i-tee", "Cybersecurity is crucial for protecting sensitive scientific data.", "Siber güvenlik, hassas bilimsel verileri korumak için çok önemlidir."],
+["Cryogenics", "Kriyojenik (düşük sıcaklık bilimi)", "krahy-uh-jen-iks", "Cryogenics plays a key role in modern space exploration.", "Kriyojenik, modern uzay araştırmalarında kilit bir rol oynar."],
+["Cryptographic", "Şifreleme ile ilgili", "krip-tuh-graf-ik", "The researcher used cryptographic algorithms to secure the network.", "Araştırmacı ağı güvence altına almak için şifreleme algoritmaları kullandı."],
+["Kinetics", "Kinetik, hareket bilimi", "ki-net-iks", "Chemical kinetics helps us understand how fast reactions occur.", "Kimyasal kinetik, reaksiyonların ne kadar hızlı gerçekleştiğini anlamamıza yardımcı olur."],
+["Decentralized", "Merkeziyetsiz", "dee-sen-truh-lahyzd", "Decentralized networks improve data sharing among scientists.", "Merkeziyetsiz ağlar, bilim insanları arasında veri paylaşımını iyileştirir."],
+["Divergence", "Iraksama, ayrışma", "dih-vur-juhns", "The divergence in their theories sparked a major scientific debate.", "Teorilerindeki ayrışma büyük bir bilimsel tartışma başlattı."],
+["Karyotype", "Karyotip, kromozom dizilimi", "kar-ee-uh-tahyp", "A karyotype analysis can reveal genetic abnormalities.", "Karyotip analizi genetik anormallikleri ortaya çıkarabilir."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

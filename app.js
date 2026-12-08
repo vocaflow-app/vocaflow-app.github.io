@@ -1177,7 +1177,14 @@ const WORDS = [
 ["Hubris", "Kibir, aşırı gurur", "HYOO-bris", "His hubris prevented him from acknowledging his own emotional vulnerability.", "Kibiri, kendi duygusal kırılganlığını kabul etmesini engelledi."],
 ["Bereavement", "Yas, yakınını kaybetme acısı", "buh-REET-vuhnt", "Coping with bereavement requires immense patience and time.", "Yasla başa çıkmak büyük bir sabır ve zaman gerektirir."],
 ["Dysphoria", "Mutsuzluk, huzursuzluk hali", "dis-FAWR-ee-uh", "Seasonal changes can sometimes trigger mild dysphoria.", "Mevsimsel değişiklikler bazen hafif bir huzursuzluk halini tetikleyebilir."],
-["Heartache", "Gönül sızısı, derin üzüntü", "HAHRT-ayk", "The sudden breakup caused him months of quiet heartache.", "Ani ayrılık ona aylar süren sessiz bir gönül sızısı yaşattı."]
+["Heartache", "Gönül sızısı, derin üzüntü", "HAHRT-ayk", "The sudden breakup caused him months of quiet heartache.", "Ani ayrılık ona aylar süren sessiz bir gönül sızısı yaşattı."],
+["Waver", "tereddüt etmek, kararsız kalmak", "WAY-ver", "He did not waver when making the difficult decision.", "Zor kararı verirken tereddüt etmedi."],
+["Wield", "etkili şekilde kullanmak, yönetmek", "weeld", "She knows how to wield her influence for positive change.", "Etkisini olumlu değişim için nasıl etkili bir şekilde kullanacağını biliyor."],
+["Wry", "alaycı, mizahi", "ry", "He gave a wry smile after hearing the unexpected news.", "Beklenmedik haberi duyunca alaycı bir gülümseme yansıttı."],
+["Insight", "kavrayış, derin içgörü", "IN-syt", "Her comments provided great insight into the project.", "Onun yorumları projeye dair harika bir kavrayış sağladı."],
+["Impediment", "engel, zorluk", "im-PED-uh-muhnt", "Language barriers can be a major impediment in daily communication.", "Dil bariyerleri günlük iletişimde büyük bir engel olabilir."],
+["Inevitable", "kaçınılmaz", "in-EV-i-tuh-buhl", "Change is an inevitable part of every workplace.", "Değişim, her iş yerinin kaçınılmaz bir parçasıdır."],
+["Intricate", "karmaşık, ayrıntılı", "IN-tri-kuht", "They discussed the intricate details of the plan.", "Planın karmaşık detaylarını tartıştılar."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

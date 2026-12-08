@@ -1198,7 +1198,14 @@ const WORDS = [
 ["Navigation", "yön bulma, navigasyon", "nav-i-GAY-shuhn", "Good navigation skills are essential for sailing.", "Yelken açmak için iyi yön bulma becerileri esastır."],
 ["Remote", "uzak, sakin", "ri-MOHT", "They booked a cabin in a remote valley.", "Uzak bir vadide bir kulübe rezervasyonu yaptırdılar."],
 ["Isolate", "izole etmek, soyutlamak", "EYE-suh-layt", "The small island is isolate from the mainland.", "Küçük ada anakaradan izole durumdadır."],
-["Relocate", "yer değiştirmek, taşınmak", "ree-loh-KAYT", "The family decided to relocate to a coastal town.", "Aile sahil kasabasına taşınmaya karar verdi."]
+["Relocate", "yer değiştirmek, taşınmak", "ree-loh-KAYT", "The family decided to relocate to a coastal town.", "Aile sahil kasabasına taşınmaya karar verdi."],
+["Masterpiece", "başyapıt", "MAS-ter-pees", "This painting is considered the artist's greatest masterpiece.", "Bu tablo, sanatçının en büyük başyapıtı olarak kabul edilir."],
+["Utterance", "söz, ifade", "UT-ər-əns", "Every poetic utterance in the book carries deep emotion.", "Kitaptaki her şiirsel ifade derin bir duygu taşır."],
+["Exposition", "sergi, fuar", "ek-spuh-ZISH-un", "The modern art exposition opens downtown tomorrow.", "Modern sanat sergisi yarın şehir merkezinde açılıyor."],
+["Unabridged", "kısaltılmamış", "un-uh-BRIJD", "She prefers reading unabridged classical novels.", "O, kısaltılmamış klasik romanları okumayı tercih eder."],
+["Monologue", "tek kişilik konuşma, monolog", "MON-uh-log", "The dramatic monologue in the third act was unforgettable.", "Üçüncü perdedeki dramatik monolog unutulmazdı."],
+["Utopian", "ütopik", "yoo-TOH-pee-un", "The novel describes a utopian society governed by artists.", "Roman, sanatçılar tarafından yönetilen ütopik bir toplumu anlatır."],
+["Elegance", "zariflik, zarafet", "EL-i-gans", "Her writing style is known for its remarkable elegance.", "Yazı tarzı olağanüstü zarafetiyle tanınır."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

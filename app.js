@@ -1163,7 +1163,14 @@ const WORDS = [
 ["Hygienic", "hijyenik, temiz", "hy-JEE-nik", "It is important to keep the kitchen clean and hygienic.", "Mutfağı temiz ve hijyenik tutmak önemlidir."],
 ["Hyperglycemia", "yüksek kan şekeri", "hy-per-gly-SEE-mee-uh", "Severe hyperglycemia requires immediate medical attention.", "Şiddetli hiperglisemi acil tıbbi müdahale gerektirir."],
 ["Hereditary", "kalıtsal, irsi", "huh-RED-uh-ter-ee", "Some medical conditions are purely hereditary.", "Bazı tıbbi durumlar tamamen kalıtsaldır."],
-["Juvenescent", "gençleşen, gençlik kazanan", "joo-vuh-NES-uhnt", "She felt juvenescent after starting her daily yoga routine.", "Günlük yoga rutinine başladıktan sonra kendini gençleşmiş hissetti."]
+["Juvenescent", "gençleşen, gençlik kazanan", "joo-vuh-NES-uhnt", "She felt juvenescent after starting her daily yoga routine.", "Günlük yoga rutinine başladıktan sonra kendini gençleşmiş hissetti."],
+["Deforestation", "ormansızlaşma", "dee-for-uh-STAY-shun", "Deforestation poses a major threat to global biodiversity.", "Ormansızlaşma, küresel biyolojik çeşitliliğe büyük bir tehdit oluşturmaktadır."],
+["Drought", "kuraklık", "drout", "The prolonged drought ruined the crops in the region.", "Uzun süren kuraklık, bölgedeki ekinleri mahvetti."],
+["Desertification", "çölleşme", "dih-zur-tuh-fuh-KAY-shun", "Climate change accelerates desertification in dry areas.", "İklim değişikliği kurak bölgelerde çölleşmeyi hızlandırıyor."],
+["Dusk", "alacakaranlık", "dusk", "Many nocturnal animals start hunting at dusk.", "Birçok gececi hayvan alacakaranlıkta avlanmaya başlar."],
+["Deciduous", "yaprak döken", "dih-SIJ-oo-us", "Deciduous forests look completely different in autumn.", "Yaprak döken ormanlar sonbaharda bambaşka görünür."],
+["Fauna", "fauna, bir bölgenin hayvanlar alemi", "FAW-nuh", "The island is home to a unique and fragile fauna.", "Bu ada, benzersiz ve kırılgan bir faunaya ev sahipliği yapmaktadır."],
+["Flora", "flora, bir bölgenin bitki örtüsü", "FLOH-ruh", "Spring rains revive the rich flora of the valley.", "Bahar yağmurları vadinin zengin fotosunu canlandırır."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

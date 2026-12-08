@@ -1170,7 +1170,14 @@ const WORDS = [
 ["Dusk", "alacakaranlık", "dusk", "Many nocturnal animals start hunting at dusk.", "Birçok gececi hayvan alacakaranlıkta avlanmaya başlar."],
 ["Deciduous", "yaprak döken", "dih-SIJ-oo-us", "Deciduous forests look completely different in autumn.", "Yaprak döken ormanlar sonbaharda bambaşka görünür."],
 ["Fauna", "fauna, bir bölgenin hayvanlar alemi", "FAW-nuh", "The island is home to a unique and fragile fauna.", "Bu ada, benzersiz ve kırılgan bir faunaya ev sahipliği yapmaktadır."],
-["Flora", "flora, bir bölgenin bitki örtüsü", "FLOH-ruh", "Spring rains revive the rich flora of the valley.", "Bahar yağmurları vadinin zengin fotosunu canlandırır."]
+["Flora", "flora, bir bölgenin bitki örtüsü", "FLOH-ruh", "Spring rains revive the rich flora of the valley.", "Bahar yağmurları vadinin zengin fotosunu canlandırır."],
+["Hostility", "Düşmanlık, saldırganlık", "ho-STIL-i-tee", "There was palpable hostility between the two rival colleagues.", "İki rakip meslektaş arasında elle tutulur bir düşmanlık vardı."],
+["Bewilderment", "Şaşkınlık, akıl ermezlik", "bih-WIL-der-muhnt", "She stared at the strange modern art piece in utter bewilderment.", "Garip modern sanat eserine tam bir şaşkınlıkla baktı."],
+["Deprivation", "Yoksunluk, mahrumiyet", "dep-ri-VAY-shuhn", "Sleep deprivation can severely affect emotional regulation.", "Uyku yoksunluğu duygusal düzenlemeyi ciddi şekilde etkileyebilir."],
+["Hubris", "Kibir, aşırı gurur", "HYOO-bris", "His hubris prevented him from acknowledging his own emotional vulnerability.", "Kibiri, kendi duygusal kırılganlığını kabul etmesini engelledi."],
+["Bereavement", "Yas, yakınını kaybetme acısı", "buh-REET-vuhnt", "Coping with bereavement requires immense patience and time.", "Yasla başa çıkmak büyük bir sabır ve zaman gerektirir."],
+["Dysphoria", "Mutsuzluk, huzursuzluk hali", "dis-FAWR-ee-uh", "Seasonal changes can sometimes trigger mild dysphoria.", "Mevsimsel değişiklikler bazen hafif bir huzursuzluk halini tetikleyebilir."],
+["Heartache", "Gönül sızısı, derin üzüntü", "HAHRT-ayk", "The sudden breakup caused him months of quiet heartache.", "Ani ayrılık ona aylar süren sessiz bir gönül sızısı yaşattı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

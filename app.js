@@ -1212,7 +1212,14 @@ const WORDS = [
 ["Kinetics", "Kinetik, hareket bilimi", "ki-net-iks", "Chemical kinetics helps us understand how fast reactions occur.", "Kimyasal kinetik, reaksiyonların ne kadar hızlı gerçekleştiğini anlamamıza yardımcı olur."],
 ["Decentralized", "Merkeziyetsiz", "dee-sen-truh-lahyzd", "Decentralized networks improve data sharing among scientists.", "Merkeziyetsiz ağlar, bilim insanları arasında veri paylaşımını iyileştirir."],
 ["Divergence", "Iraksama, ayrışma", "dih-vur-juhns", "The divergence in their theories sparked a major scientific debate.", "Teorilerindeki ayrışma büyük bir bilimsel tartışma başlattı."],
-["Karyotype", "Karyotip, kromozom dizilimi", "kar-ee-uh-tahyp", "A karyotype analysis can reveal genetic abnormalities.", "Karyotip analizi genetik anormallikleri ortaya çıkarabilir."]
+["Karyotype", "Karyotip, kromozom dizilimi", "kar-ee-uh-tahyp", "A karyotype analysis can reveal genetic abnormalities.", "Karyotip analizi genetik anormallikleri ortaya çıkarabilir."],
+["Fetter", "Kısıtlamak, pranga vurmak", "FET-ər", "Strict laws can fetter the freedom of speech in some cases.", "Katı yasalar bazı durumlarda ifade özgürlüğünü kısıtlayabilir."],
+["Juristic", "Hukuki, hukuksal", "jʊ-RIS-tik", "The agreement was analyzed from a strict juristic perspective.", "Anlaşma katı bir hukuki perspektiften analiz edildi."],
+["Bane", "Bela, başa bela olan şey", "bān", "Corruption is often considered the bane of a fair society.", "Yolsuzluk genellikle adil bir toplumun belası olarak kabul edilir."],
+["Forfeit", "Hakkını kaybetmek, müsadere etmek", "Fȯr-fət", "Criminals may forfeit their right to vote.", "Suçlular oy verme haklarını kaybedebilirler."],
+["Judicature", "Yargı sistemi, adliye", "JOO-di-kə-chər", "The independent judicature ensures the rule of law.", "Bağımsız yargı sistemi hukuk devleti ilkesini garanti eder."],
+["Blasphemy", "Kutsala saygısızlık, dine küfür", "BLAS-fə-mē", "The old law against blasphemy was finally abolished.", "Dine saygısızlıkla ilgili eski yasa nihayet yürürlükten kaldırıldı."],
+["Furtive", "Gizli, sinsi", "FÉR-tiv", "He made a furtive glance at the confidential documents.", "Gizli belgelere sinsi bir bakış attı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1184,7 +1184,14 @@ const WORDS = [
 ["Insight", "kavrayış, derin içgörü", "IN-syt", "Her comments provided great insight into the project.", "Onun yorumları projeye dair harika bir kavrayış sağladı."],
 ["Impediment", "engel, zorluk", "im-PED-uh-muhnt", "Language barriers can be a major impediment in daily communication.", "Dil bariyerleri günlük iletişimde büyük bir engel olabilir."],
 ["Inevitable", "kaçınılmaz", "in-EV-i-tuh-buhl", "Change is an inevitable part of every workplace.", "Değişim, her iş yerinin kaçınılmaz bir parçasıdır."],
-["Intricate", "karmaşık, ayrıntılı", "IN-tri-kuht", "They discussed the intricate details of the plan.", "Planın karmaşık detaylarını tartıştılar."]
+["Intricate", "karmaşık, ayrıntılı", "IN-tri-kuht", "They discussed the intricate details of the plan.", "Planın karmaşık detaylarını tartıştılar."],
+["Grief", "Derin üzüntü, yas", "grief", "She felt a deep sense of grief after losing her pet.", "Evcil hayvanını kaybettikten sonra derin bir yas hissetti."],
+["Guilt", "Suçluluk duygusu", "gilt", "He was overwhelmed by guilt for lying to his friend.", "Arkadaşına yalan söylediği için suçluluk duygusuyla boğuşuyordu."],
+["Gloom", "Karamsarlık, kasvet", "gloom", "A sense of gloom filled the room as they heard the bad news.", "Kötü haberi duyduklarında odada bir kasvet havası oluştu."],
+["Gratification", "Tatmin, hoşnutluk", "grat-uh-fi-KAY-shuhn", "Instant gratification rarely leads to long-term happiness.", "Anlık tatmin nadiren uzun vadeli mutluluğa yol açar."],
+["Grumble", "Söylenmek, şikayet etmek", "gruhm-buhl", "He always finds a reason to grumble about the weather.", "Hava durumu hakkında söylenmek için her zaman bir neden bulur."],
+["Giggle", "Kıkırdamak", "gig-uhl", "The children began to giggle during the quiet lecture.", "Çocuklar sessiz ders sırasında kıkırdamaya başladılar."],
+["Unsettled", "Huzursuz, kararsız", "uhn-SET-uhld", "She felt unsettled after watching the scary movie.", "Korkunç filmi izledikten sonra kendini huzursuz hissetti."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

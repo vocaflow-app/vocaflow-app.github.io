@@ -1219,7 +1219,14 @@ const WORDS = [
 ["Forfeit", "Hakkını kaybetmek, müsadere etmek", "Fȯr-fət", "Criminals may forfeit their right to vote.", "Suçlular oy verme haklarını kaybedebilirler."],
 ["Judicature", "Yargı sistemi, adliye", "JOO-di-kə-chər", "The independent judicature ensures the rule of law.", "Bağımsız yargı sistemi hukuk devleti ilkesini garanti eder."],
 ["Blasphemy", "Kutsala saygısızlık, dine küfür", "BLAS-fə-mē", "The old law against blasphemy was finally abolished.", "Dine saygısızlıkla ilgili eski yasa nihayet yürürlükten kaldırıldı."],
-["Furtive", "Gizli, sinsi", "FÉR-tiv", "He made a furtive glance at the confidential documents.", "Gizli belgelere sinsi bir bakış attı."]
+["Furtive", "Gizli, sinsi", "FÉR-tiv", "He made a furtive glance at the confidential documents.", "Gizli belgelere sinsi bir bakış attı."],
+["Telemetry", "uzaktan veri iletimi", "tə-LEM-ə-trē", "The rocket sent valuable telemetry data back to the base.", "Roket, merkeze değerli uzaktan veri iletimi verileri gönderdi."],
+["Vigilance", "dikkat, uyanıklık", "VIJ-ə-ləns", "Cyber security requires constant vigilance against new threats.", "Siber güvenlik, yeni tehditlere karşı sürekli dikkat gerektirir."],
+["Replicate", "kopyalamak, tıpkısını üretmek", "REP-lə-kayt", "Scientists tried to replicate the experiment in another lab.", "Bilim insanları deneyi başka bir laboratuvarda kopyalamaya çalıştı."],
+["Transcript", "döküm, yazılı metin", "TRAN-skript", "The software generated a text transcript of the audio recording.", "Yazılım, ses kaydının yazılı metin dökümünü oluşturdu."],
+["Validate", "doğrulamak, geçerli kılmak", "VAL-ə-dayt", "Tests were conducted to validate the software algorithm.", "Yazılım algoritmasını doğrulamak için testler yapıldı."],
+["Rupture", "patlama, yırtılma", "RUP-chər", "High pressure can cause the pipeline to rupture.", "Yüksek basınç boru hattının patlamasına neden olabilir."],
+["Threshold", "eşik", "THRESH-hold", "The sensor triggers an alarm when temperature exceeds the threshold.", "Sıcaklık eşiği aştığında sensör bir alarm tetikler."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1156,7 +1156,14 @@ const WORDS = [
 ["Hurdle", "engel", "HUR-duhl", "Financial difficulties were the biggest hurdle they had to overcome.", "Maddi sıkıntılar üstesinden gelmek zorunda kaldıkları en büyük engeldi."],
 ["Jeopardize", "tehlikeye atmak", "JEP-ur-dyz", "Do not do anything that might jeopardize your future career.", "Gelecekteki kariyerinizi tehlikeye atabilecek hiçbir şey yapmayın."],
 ["Jolt", "sarsıntı, şok etmek", "JOHLT", "The sudden news of the merger gave everyone a rude jolt.", "Birleşmeyle ilgili ani haber herkesi sert bir şekilde sarstı."],
-["Juncture", "kritik kavşak, an", "JUNK-chur", "At this juncture, we cannot afford to make any mistakes.", "Bu kritik aşamada hiçbir hata yapma lüksümüz yok."]
+["Juncture", "kritik kavşak, an", "JUNK-chur", "At this juncture, we cannot afford to make any mistakes.", "Bu kritik aşamada hiçbir hata yapma lüksümüz yok."],
+["Hesitant", "tereddütlü, çekingen", "HEZ-uh-tuhnt", "She was hesitant to sign the new contract.", "Yeni sözleşmeyi imzalamakta tereddüt ediyordu."],
+["Hazardous", "tehlikeli, riskli", "HAZ-uh-duhsuhzuu", "Driving in this heavy snow can be hazardous.", "Bu yoğun kar yağışında araba sürmek tehlikeli olabilir."],
+["Hypothesis", "hipotez, varsayım", "hy-POTH-uh-sis", "The scientists tested their hypothesis in the lab.", "Bilim insanları laboratuvarda hipotezlerini test ettiler."],
+["Hygienic", "hijyenik, temiz", "hy-JEE-nik", "It is important to keep the kitchen clean and hygienic.", "Mutfağı temiz ve hijyenik tutmak önemlidir."],
+["Hyperglycemia", "yüksek kan şekeri", "hy-per-gly-SEE-mee-uh", "Severe hyperglycemia requires immediate medical attention.", "Şiddetli hiperglisemi acil tıbbi müdahale gerektirir."],
+["Hereditary", "kalıtsal, irsi", "huh-RED-uh-ter-ee", "Some medical conditions are purely hereditary.", "Bazı tıbbi durumlar tamamen kalıtsaldır."],
+["Juvenescent", "gençleşen, gençlik kazanan", "joo-vuh-NES-uhnt", "She felt juvenescent after starting her daily yoga routine.", "Günlük yoga rutinine başladıktan sonra kendini gençleşmiş hissetti."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1135,7 +1135,14 @@ const WORDS = [
 ["Astute", "kurnaz, zeki, kavrayışlı", "ə-STOOT", "He made an astute observation about the market.", "Piyasa hakkında kavrayışlı bir gözlemde bulundu."],
 ["Candlelight", "mum ışığı", "KAN-dəl-līt", "They had a romantic candlelight dinner.", "Romantik bir mum ışığında akşam yemeği yediler."],
 ["Abhor", "tiksinmek, nefret etmek", "ab-HOR", "I abhor violence in any form.", "Şiddetin her türlüsünden tiksinirim."],
-["Anomalous", "anormal, kural dışı", "ə-NOM-ə-ləs", "The test results showed an anomalous pattern.", "Test sonuçları anormal bir örüntü gösterdi."]
+["Anomalous", "anormal, kural dışı", "ə-NOM-ə-ləs", "The test results showed an anomalous pattern.", "Test sonuçları anormal bir örüntü gösterdi."],
+["Eradication", "kökünü kazıma, yok etme", "ih-rad-i-KAY-shuhn", "The eradication of chronic diseases requires global cooperation.", "Kronik hastalıkların kökünün kazınması küresel işbirliği gerektirir."],
+["Sustenance", "besin, geçim, yaşam desteği", "SUHS-tuh-nuhns", "Clean water is essential sustenance for all living creatures.", "Temiz su, tüm canlılar için hayati önem taşıyan bir besindir."],
+["Vitality", "canlılık, yaşam enerjisi", "vy-TAL-i-tee", "Regular physical activity restores mental and physical vitality.", "Düzenli fiziksel aktivite zihinsel ve fiziksel canlılığı geri kazandırır."],
+["Sanitation", "sağlık koşulları, hijyen", "san-i-TAY-shuhn", "Proper sanitation prevents the spread of dangerous infections.", "Uygun hijyen koşulları tehlikeli enfeksiyonların yayılmasını önler."],
+["Etiology", "hastalıkların kökeni bilimi", "ee-tee-OL-uh-jee", "Researchers are still studying the etiology of this rare syndrome.", "Araştırmacılar hala bu nadir sendromun kökenini inceliyorlar."],
+["Somnolence", "aşırı uyku hali, uykululuk", "SOM-nuh-luhns", "Daytime somnolence can be a sign of poor sleep quality.", "Gündüz aşırı uyku hali kötü uyku kalitesinin bir göstergesi olabilir."],
+["Vulnerability", "savunmasızlık, kırılganlık", "vuhl-ner-uh-BIL-i-tee", "Stress increases the psychological vulnerability of individuals.", "Stres, bireylerin psikolojik savunmasızlığını artırır."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1149,7 +1149,14 @@ const WORDS = [
 ["Knack", "beceri, yetenek", "nak", "She has a special knack for remembering people's names.", "İnsanların isimlerini hatırda tutma konusunda özel bir yeteneği var."],
 ["Junction", "kavşak, birleşim noktası", "JUNK-shun", "Turn left at the next traffic junction.", "Bir sonraki trafik kavşağından sola dönün."],
 ["Knit", "örmek", "nit", "My grandmother likes to knit warm sweaters for winter.", "Büyükannem kış için sıcak kazaklar örmeyi sever."],
-["Neutralize", "etkisiz hale getirmek", "NOO-truh-lyz", "They took steps to neutralize the potential threat.", "Olası tehdidi etkisiz hale getirmek için adımlar attılar."]
+["Neutralize", "etkisiz hale getirmek", "NOO-truh-lyz", "They took steps to neutralize the potential threat.", "Olası tehdidi etkisiz hale getirmek için adımlar attılar."],
+["Hesitate", "tereddüt etmek", "HEZ-uh-tayt", "Do not hesitate to ask if you have any questions.", "Herhangi bir sorunuz varsa sormaktan tereddüt etmeyin."],
+["Hasty", "aceleci", "HAY-stee", "A hasty decision often leads to regrettable mistakes.", "Aceleci bir karar genellikle pişmanlık yaratan hatalara yol açar."],
+["Humble", "alçakgönüllü", "HUHM-buhl", "Despite his great success, he remains remarkably humble.", "Büyük başarısına rağmen son derece alçakgönüllü kalmaya devam ediyor."],
+["Hurdle", "engel", "HUR-duhl", "Financial difficulties were the biggest hurdle they had to overcome.", "Maddi sıkıntılar üstesinden gelmek zorunda kaldıkları en büyük engeldi."],
+["Jeopardize", "tehlikeye atmak", "JEP-ur-dyz", "Do not do anything that might jeopardize your future career.", "Gelecekteki kariyerinizi tehlikeye atabilecek hiçbir şey yapmayın."],
+["Jolt", "sarsıntı, şok etmek", "JOHLT", "The sudden news of the merger gave everyone a rude jolt.", "Birleşmeyle ilgili ani haber herkesi sert bir şekilde sarstı."],
+["Juncture", "kritik kavşak, an", "JUNK-chur", "At this juncture, we cannot afford to make any mistakes.", "Bu kritik aşamada hiçbir hata yapma lüksümüz yok."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

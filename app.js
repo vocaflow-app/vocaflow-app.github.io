@@ -1191,7 +1191,14 @@ const WORDS = [
 ["Gratification", "Tatmin, hoşnutluk", "grat-uh-fi-KAY-shuhn", "Instant gratification rarely leads to long-term happiness.", "Anlık tatmin nadiren uzun vadeli mutluluğa yol açar."],
 ["Grumble", "Söylenmek, şikayet etmek", "gruhm-buhl", "He always finds a reason to grumble about the weather.", "Hava durumu hakkında söylenmek için her zaman bir neden bulur."],
 ["Giggle", "Kıkırdamak", "gig-uhl", "The children began to giggle during the quiet lecture.", "Çocuklar sessiz ders sırasında kıkırdamaya başladılar."],
-["Unsettled", "Huzursuz, kararsız", "uhn-SET-uhld", "She felt unsettled after watching the scary movie.", "Korkunç filmi izledikten sonra kendini huzursuz hissetti."]
+["Unsettled", "Huzursuz, kararsız", "uhn-SET-uhld", "She felt unsettled after watching the scary movie.", "Korkunç filmi izledikten sonra kendini huzursuz hissetti."],
+["Itinerary", "seyahat programı", "eye-TIN-uh-rer-ee", "We need to update our travel itinerary before tomorrow.", "Yarın öncesinde seyahat programımızı güncellememiz gerekiyor."],
+["Nomadic", "göçebe", "noh-MAD-ik", "They lived a nomadic lifestyle, traveling across the steppes.", "Bozkırlar boyunca seyahat ederek göçebe bir yaşam tarzı sürdurdüler."],
+["Rugged", "engebeli, sarp", "RUG-id", "The hikers explored the rugged terrain of the mountains.", "Doğa yürüyüşü yapanlar dağların engebeli arazisini keşfettiler."],
+["Navigation", "yön bulma, navigasyon", "nav-i-GAY-shuhn", "Good navigation skills are essential for sailing.", "Yelken açmak için iyi yön bulma becerileri esastır."],
+["Remote", "uzak, sakin", "ri-MOHT", "They booked a cabin in a remote valley.", "Uzak bir vadide bir kulübe rezervasyonu yaptırdılar."],
+["Isolate", "izole etmek, soyutlamak", "EYE-suh-layt", "The small island is isolate from the mainland.", "Küçük ada anakaradan izole durumdadır."],
+["Relocate", "yer değiştirmek, taşınmak", "ree-loh-KAYT", "The family decided to relocate to a coastal town.", "Aile sahil kasabasına taşınmaya karar verdi."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

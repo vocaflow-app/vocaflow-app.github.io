@@ -17,7 +17,8 @@ self.addEventListener("activate", e =>
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, { cache: "no-cache" })
+
       .then(res => {
         if (res && res.ok) {
           const copy = res.clone();

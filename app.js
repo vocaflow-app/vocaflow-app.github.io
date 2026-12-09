@@ -1226,7 +1226,14 @@ const WORDS = [
 ["Transcript", "döküm, yazılı metin", "TRAN-skript", "The software generated a text transcript of the audio recording.", "Yazılım, ses kaydının yazılı metin dökümünü oluşturdu."],
 ["Validate", "doğrulamak, geçerli kılmak", "VAL-ə-dayt", "Tests were conducted to validate the software algorithm.", "Yazılım algoritmasını doğrulamak için testler yapıldı."],
 ["Rupture", "patlama, yırtılma", "RUP-chər", "High pressure can cause the pipeline to rupture.", "Yüksek basınç boru hattının patlamasına neden olabilir."],
-["Threshold", "eşik", "THRESH-hold", "The sensor triggers an alarm when temperature exceeds the threshold.", "Sıcaklık eşiği aştığında sensör bir alarm tetikler."]
+["Threshold", "eşik", "THRESH-hold", "The sensor triggers an alarm when temperature exceeds the threshold.", "Sıcaklık eşiği aştığında sensör bir alarm tetikler."],
+["Sojourn", "geçici kalış, konaklama", "SO-jurn", "Our brief sojourn in the mountain village was refreshing.", "Dağ köyündeki kısa konaklamamız tazeleyiciydi."],
+["Sartorial", "giyim kuşamla ilgili", "sar-TOR-ee-ul", "Milan is famous for its sartorial elegance and fashion.", "Milano, giyim kuşam zarafeti ve modasıyla ünlüdür."],
+["Bucolic", "kırsal, pastoral", "byoo-KOL-ik", "We enjoyed the bucolic landscape during our train ride.", "Tren yolculuğumuz sırasında kırsal manzaranın tadını çıkardık."],
+["Strait", "boğaz (su yolu)", "strayt", "The ship navigated carefully through the narrow strait.", "Gemi dar boğazdan dikkatle geçti."],
+["Scenic", "manzaralı, doğa güzelliği olan", "SEE-nik", "We chose the scenic route along the coastal cliffs.", "Kıyı kayalıkları boyunca uzanan manzaralı rotayı seçtik."],
+["Basepath", "ana rota, taban yolu", "BAYS-path", "Hikers gathered at the basePath before climbing the peak.", "Yürüyüşçüler zirveye tırmanmadan önce ana rotada toplandı."],
+["Submerged", "sular altında kalmış, batık", "sub-MERJD", "The ancient ruins remained submerged beneath the lake.", "Antik kalıntılar gölün altında sulara gömülü kaldı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

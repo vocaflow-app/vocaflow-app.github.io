@@ -1233,7 +1233,14 @@ const WORDS = [
 ["Strait", "boğaz (su yolu)", "strayt", "The ship navigated carefully through the narrow strait.", "Gemi dar boğazdan dikkatle geçti."],
 ["Scenic", "manzaralı, doğa güzelliği olan", "SEE-nik", "We chose the scenic route along the coastal cliffs.", "Kıyı kayalıkları boyunca uzanan manzaralı rotayı seçtik."],
 ["Basepath", "ana rota, taban yolu", "BAYS-path", "Hikers gathered at the basePath before climbing the peak.", "Yürüyüşçüler zirveye tırmanmadan önce ana rotada toplandı."],
-["Submerged", "sular altında kalmış, batık", "sub-MERJD", "The ancient ruins remained submerged beneath the lake.", "Antik kalıntılar gölün altında sulara gömülü kaldı."]
+["Submerged", "sular altında kalmış, batık", "sub-MERJD", "The ancient ruins remained submerged beneath the lake.", "Antik kalıntılar gölün altında sulara gömülü kaldı."],
+["Cardiovascular", "kalp ve damar sistemi ile ilgili", "kär-dē-ō-vas-kyə-lər", "Regular cardiovascular exercise keeps your heart strong.", "Düzenli kardiyovasküler egzersiz kalbinizi güçlü tutar."],
+["Contamination", "kirlenme, bulaşma", "kən-tam-ə-nā-shən", "Pure water prevents bacterial contamination in food preparation.", "Saf su, gıda hazırlığında bakteriyel bulaşmayı önler."],
+["Chronic", "kronik, uzun süren", "krän-ik", "Yoga helps many people manage chronic back pain.", "Yoga, birçok insanın kronik sırt ağrısıyla başa çıkmasına yardımcı olur."],
+["Calories", "kalori", "kal-ə-rēz", "Burning extra calories through walking is great for wellness.", "Yürüyüş yaparak ekstra kalori yakmak zindelik için harikadır."],
+["Convalescence", "iyileşme dönemi, nekahat", "kän-və-les-əns", "Proper nutrition speeds up convalescence after a major surgery.", "Doğru beslenme büyük bir ameliyat sonrası iyileşme dönemini hızlandırır."],
+["Cholesterol", "kolesterol", "kə-les-tə-rôl", "Eating oats can help lower unhealthy cholesterol levels.", "Yulaf yemek, sağlıksız kolesterol seviyelerini düşürmeye yardımcı olabilir."],
+["Immunity", "bağışıklık", "i-myü-nə-tē", "Vitamin C is known for boosting natural immunity.", "C vitamini doğal bağışıklığı güçlendirmesiyle bilinir."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

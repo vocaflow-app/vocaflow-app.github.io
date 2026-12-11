@@ -1240,7 +1240,14 @@ const WORDS = [
 ["Calories", "kalori", "kal-ə-rēz", "Burning extra calories through walking is great for wellness.", "Yürüyüş yaparak ekstra kalori yakmak zindelik için harikadır."],
 ["Convalescence", "iyileşme dönemi, nekahat", "kän-və-les-əns", "Proper nutrition speeds up convalescence after a major surgery.", "Doğru beslenme büyük bir ameliyat sonrası iyileşme dönemini hızlandırır."],
 ["Cholesterol", "kolesterol", "kə-les-tə-rôl", "Eating oats can help lower unhealthy cholesterol levels.", "Yulaf yemek, sağlıksız kolesterol seviyelerini düşürmeye yardımcı olabilir."],
-["Immunity", "bağışıklık", "i-myü-nə-tē", "Vitamin C is known for boosting natural immunity.", "C vitamini doğal bağışıklığı güçlendirmesiyle bilinir."]
+["Immunity", "bağışıklık", "i-myü-nə-tē", "Vitamin C is known for boosting natural immunity.", "C vitamini doğal bağışıklığı güçlendirmesiyle bilinir."],
+["Monolith", "tek parça büyük taş yapı veya anıt", "MA-nuh-lith", "The modernist museum is a stark concrete monolith.", "Modernist müze, sade bir beton monolittir."],
+["Minimalism", "sadeliği ve az sayıda unsuru savunan tasarım akımı", "MI-nuh-muh-li-zum", "Minimalism defines the interior design of the apartment.", "Minimalizm, dairenin iç tasarımını tanımlar."],
+["Mezzanine", "ara kat, asma kat", "ME-zuh-neen", "The library features a cozy reading area on the mezzanine.", "Kütüphanenin asma katında rahat bir okuma alanı bulunmaktadır."],
+["Mullion", "pencere veya cam cephe bölme çubuğu", "MUL-yun", "The historic windows retain their original stone mullions.", "Tarihi pencereler orijinal taş bölme çubuklarını korumaktadır."],
+["Modulation", "mimaride biçim veya hacimlerin uyumlu değişimi", "mah-juh-LAY-shun", "The facade has a subtle modulation of light and shadow.", "Cephe, ışık ve gölgenin zarif bir biçimsel değişimine sahiptir."],
+["Gable", "üçgen çatı alnı, kalkan duvarı", "GAY-bul", "The traditional cottage has a steeply pitched gable.", "Geleneksel kır evinin dik açılı bir çatı alın duvarı vardır."],
+["Grid", "düzenli çizgi ağı, ızgara planı", "GRID", "Urban planners laid out the city on a strict grid.", "Şehir plancıları şehri katı bir ızgara planına göre yerleştirdi."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

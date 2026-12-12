@@ -1247,7 +1247,14 @@ const WORDS = [
 ["Mullion", "pencere veya cam cephe bölme çubuğu", "MUL-yun", "The historic windows retain their original stone mullions.", "Tarihi pencereler orijinal taş bölme çubuklarını korumaktadır."],
 ["Modulation", "mimaride biçim veya hacimlerin uyumlu değişimi", "mah-juh-LAY-shun", "The facade has a subtle modulation of light and shadow.", "Cephe, ışık ve gölgenin zarif bir biçimsel değişimine sahiptir."],
 ["Gable", "üçgen çatı alnı, kalkan duvarı", "GAY-bul", "The traditional cottage has a steeply pitched gable.", "Geleneksel kır evinin dik açılı bir çatı alın duvarı vardır."],
-["Grid", "düzenli çizgi ağı, ızgara planı", "GRID", "Urban planners laid out the city on a strict grid.", "Şehir plancıları şehri katı bir ızgara planına göre yerleştirdi."]
+["Grid", "düzenli çizgi ağı, ızgara planı", "GRID", "Urban planners laid out the city on a strict grid.", "Şehir plancıları şehri katı bir ızgara planına göre yerleştirdi."],
+["Solipsism", "yalnızca kendi zihninin varlığından emin olabilme felsefi görüşü", "SO-lip-siz-əm", "His philosophical argument dangerously bordered on solipsism.", "Felsefi argümanı tehlikeli bir şekilde solipsizme (tekçiliğe) dayanıyordu."],
+["Sentimental", "aşırı duygusal, hatıralara düşkün", "sen-tuh-MEN-tuhl", "She keeps old letters for sentimental reasons.", "Eski mektupları duygusal nedenlerle saklıyor."],
+["Stigma", "toplumsal damga, utanç kaynağı", "STIG-muh", "We need to remove the social stigma attached to mental health issues.", "Ruh sağlığı sorunlarına yapıştırılan toplumsal damgayı kaldırmalıyız."],
+["Sorrow", "derin keder, üzüntü", "SAR-oh", "She could not hide her deep sorrow after the loss.", "Kayıp sonrası derin kederini saklayamadı."],
+["Ebullient", "coşkulu, neşeden kabına sığmayan", "ih-BUL-yuhnt", "The children were ebullient upon hearing the good news.", "Çocuklar güzel haberi duyunca çok coşkuluydular."],
+["Somber", "karanlık, kasvetli, ağırbaşlı", "SOM-ber", "A somber mood filled the room as they discussed the trauma.", "Travmayı tartışırken odada kasvetli bir hava hâkimdi."],
+["Solace", "teselli, avuntu", "SOL-is", "Art can provide immense solace during hard psychological times.", "Sanat, zor psikolojik zamanlarda büyük bir teselli sağlayabilir."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1254,7 +1254,14 @@ const WORDS = [
 ["Sorrow", "derin keder, üzüntü", "SAR-oh", "She could not hide her deep sorrow after the loss.", "Kayıp sonrası derin kederini saklayamadı."],
 ["Ebullient", "coşkulu, neşeden kabına sığmayan", "ih-BUL-yuhnt", "The children were ebullient upon hearing the good news.", "Çocuklar güzel haberi duyunca çok coşkuluydular."],
 ["Somber", "karanlık, kasvetli, ağırbaşlı", "SOM-ber", "A somber mood filled the room as they discussed the trauma.", "Travmayı tartışırken odada kasvetli bir hava hâkimdi."],
-["Solace", "teselli, avuntu", "SOL-is", "Art can provide immense solace during hard psychological times.", "Sanat, zor psikolojik zamanlarda büyük bir teselli sağlayabilir."]
+["Solace", "teselli, avuntu", "SOL-is", "Art can provide immense solace during hard psychological times.", "Sanat, zor psikolojik zamanlarda büyük bir teselli sağlayabilir."],
+["Garnish", "süslemek, garnitür", "GAHR-nish", "She chose to garnish the soup with fresh herbs.", "Çorbayı taze otlarla süslemeyi seçti."],
+["Nurturing", "besleyen, gelişimini destekleyen", "NUR-chuh-ring", "A nurturing environment helps children learn faster.", "Destekleyici bir ortam çocukların daha hızlı öğrenmesine yardımcı olur."],
+["Gerrymandering", "seçim sınırlarıyla hileli oynamak", "JER-ee-man-der-ing", "The politicians were accused of gerrymandering.", "Politikacılar seçim sınırlarıyla hileli oynamakla suçlandı."],
+["Jubilation", "büyük sevinç, coşku", "joo-buh-LAY-shun", "There was great jubilation after the final whistle.", "Son düdükten sonra büyük bir sevinç yaşandı."],
+["Glitch", "ufak aksaklık, teknik hata", "glich", "A minor glitch caused the website to crash.", "Ufak bir aksaklık web sitesinin çökmesine neden oldu."],
+["Noxious", "zararlı, zehirli", "NOK-shus", "The factory emitted noxious fumes into the air.", "Fabrika havaya zararlı gazlar saldı."],
+["Jettison", "elden çıkarmak, fırlatıp atmak", "JET-ih-zun", "The company decided to jettison the failed project.", "Şirket başarısız projeyi elden çıkarmaya karar verdi."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

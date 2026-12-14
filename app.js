@@ -1261,7 +1261,14 @@ const WORDS = [
 ["Jubilation", "büyük sevinç, coşku", "joo-buh-LAY-shun", "There was great jubilation after the final whistle.", "Son düdükten sonra büyük bir sevinç yaşandı."],
 ["Glitch", "ufak aksaklık, teknik hata", "glich", "A minor glitch caused the website to crash.", "Ufak bir aksaklık web sitesinin çökmesine neden oldu."],
 ["Noxious", "zararlı, zehirli", "NOK-shus", "The factory emitted noxious fumes into the air.", "Fabrika havaya zararlı gazlar saldı."],
-["Jettison", "elden çıkarmak, fırlatıp atmak", "JET-ih-zun", "The company decided to jettison the failed project.", "Şirket başarısız projeyi elden çıkarmaya karar verdi."]
+["Jettison", "elden çıkarmak, fırlatıp atmak", "JET-ih-zun", "The company decided to jettison the failed project.", "Şirket başarısız projeyi elden çıkarmaya karar verdi."],
+["Malaise", "Genel bir huzursuzluk veya keyifsizlik hali", "mə-LAYZ", "He could not shake off the unexplained malaise he felt all morning.", "Tüm sabah hissettiği açıklanamayan keyifsizliği üzerinden atamadı."],
+["Morose", "Asık suratlı, huysuz, pesimist", "mə-ROHS", "After receiving the bad news, he remained morose and silent in the corner.", "Kötü haberi aldıktan sonra köşe de asık suratlı ve sessiz kaldı."],
+["Mirth", "Neşe, şenlik, eğlence", "MERTH", "The room was filled with laughter and innocent mirth.", "Oda kahkaha ve masum bir neşeyle doluydu."],
+["Miffed", "Hafifçe alınmış, gücenmiş", "MIFT", "She was slightly miffed because nobody asked for her opinion.", "Kimse onun fikrini sormadığı için hafifçe gücenmişti."],
+["Bewilder", "Şaşırtmak, aklını karıştırmak", "bi-WIL-dər", "Complex psychological theories often bewilder beginners in the field.", "Karmaşık psikoloji teorileri genellikle alandaki yeni başlayanların kafasını karıştırır."],
+["Blissful", "Mutluluk dolu, huzurlu", "BLIS-fəl", "They spent a blissful weekend away from the stress of city life.", "Şehir hayatının stresinden uzak, mutluluk dolu bir hafta sonu geçirdiler."],
+["Buoyant", "Neşeli, hayata olumlu bakan, dirençli", "BOY-ənt", "Despite the setbacks, her buoyant personality helped her stay positive.", "Yaşadığı aksiliklere rağmen neşeli kişiliği pozitif kalmasını sağladı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

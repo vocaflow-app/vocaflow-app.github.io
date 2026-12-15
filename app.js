@@ -1268,7 +1268,14 @@ const WORDS = [
 ["Miffed", "Hafifçe alınmış, gücenmiş", "MIFT", "She was slightly miffed because nobody asked for her opinion.", "Kimse onun fikrini sormadığı için hafifçe gücenmişti."],
 ["Bewilder", "Şaşırtmak, aklını karıştırmak", "bi-WIL-dər", "Complex psychological theories often bewilder beginners in the field.", "Karmaşık psikoloji teorileri genellikle alandaki yeni başlayanların kafasını karıştırır."],
 ["Blissful", "Mutluluk dolu, huzurlu", "BLIS-fəl", "They spent a blissful weekend away from the stress of city life.", "Şehir hayatının stresinden uzak, mutluluk dolu bir hafta sonu geçirdiler."],
-["Buoyant", "Neşeli, hayata olumlu bakan, dirençli", "BOY-ənt", "Despite the setbacks, her buoyant personality helped her stay positive.", "Yaşadığı aksiliklere rağmen neşeli kişiliği pozitif kalmasını sağladı."]
+["Buoyant", "Neşeli, hayata olumlu bakan, dirençli", "BOY-ənt", "Despite the setbacks, her buoyant personality helped her stay positive.", "Yaşadığı aksiliklere rağmen neşeli kişiliği pozitif kalmasını sağladı."],
+["Cellular", "hücresel", "SEL-yə-lər", "Cellular damage can be repaired by proper nutrition and rest.", "Hücresel hasar, uygun beslenme ve dinlenme ile onarılabilir."],
+["Chronicled", "kaydedilmiş, kroniği tutulmuş", "KRON-ih-kəld", "The patient's recovery process was carefully chronicled by her physician.", "Hastanın iyileşme süreci doktoru tarafından dikkatle kaydedildi."],
+["Circadian", "sirkadiyen, 24 saatlik biyolojik ritim", "sər-KAY-dEE-ən", "A healthy circadian rhythm improves both sleep quality and overall well-being.", "Sağlıklı bir sirkadiyen ritim, hem uyku kalitesini hem de genel sağlığı iyileştirir."],
+["Coagulation", "pıhtılaşma", "koʊ-ag-yə-LAY-shən", "Vitamin K plays a vital role in blood coagulation during an injury.", "K Vitamini, bir yaralanma sırasında kanın pıhtılaşmasında hayati bir rol oynar."],
+["Collagen", "kolajen, bağ dokusu proteini", "KOL-ə-jən", "Collagen supplements are widely used to maintain skin elasticity and joint health.", "Kolajen takviyeleri, cilt elastikiyetini ve eklem sağlığını korumak için yaygın olarak kullanılır."],
+["Comatose", "komada, bilinci kapalı", "KOM-ə-toʊs", "The injured driver remained comatose for several weeks after the accident.", "Yaralı sürücü kazadan sonra birkaç hafta komada kaldı."],
+["Cytokine", "sitokin, bağışıklık sistemi sinyal molekülü", "SY-tə-kyne", "Inflammation occurs when white blood cells release a specific cytokine.", "Akyuvarlar belirli bir sitokin salgıladığında iltihaplanma meydana gelir."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

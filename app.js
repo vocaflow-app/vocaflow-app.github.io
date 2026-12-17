@@ -1275,7 +1275,14 @@ const WORDS = [
 ["Coagulation", "pıhtılaşma", "koʊ-ag-yə-LAY-shən", "Vitamin K plays a vital role in blood coagulation during an injury.", "K Vitamini, bir yaralanma sırasında kanın pıhtılaşmasında hayati bir rol oynar."],
 ["Collagen", "kolajen, bağ dokusu proteini", "KOL-ə-jən", "Collagen supplements are widely used to maintain skin elasticity and joint health.", "Kolajen takviyeleri, cilt elastikiyetini ve eklem sağlığını korumak için yaygın olarak kullanılır."],
 ["Comatose", "komada, bilinci kapalı", "KOM-ə-toʊs", "The injured driver remained comatose for several weeks after the accident.", "Yaralı sürücü kazadan sonra birkaç hafta komada kaldı."],
-["Cytokine", "sitokin, bağışıklık sistemi sinyal molekülü", "SY-tə-kyne", "Inflammation occurs when white blood cells release a specific cytokine.", "Akyuvarlar belirli bir sitokin salgıladığında iltihaplanma meydana gelir."]
+["Cytokine", "sitokin, bağışıklık sistemi sinyal molekülü", "SY-tə-kyne", "Inflammation occurs when white blood cells release a specific cytokine.", "Akyuvarlar belirli bir sitokin salgıladığında iltihaplanma meydana gelir."],
+["Retaliation", "misilleme, öç alma", "rɪ-ˌta-lē-ˈā-shən", "The country launched an attack in retaliation for the border violation.", "Ülke, sınır ihlaline misilleme olarak bir saldırı başlattı."],
+["Dissent", "aykırı görüş, muhalefet", "dɪ-ˈsent", "There is growing dissent among citizens regarding the new tax policy.", "Yeni vergi politikasıyla ilgili vatandaşlar arasında artan bir muhalefet var."],
+["Grievance", "şikayet, yakınılan durum", "ˈgrē-vən(t)s", "Workers filed a formal grievance against the management.", "İşçiler yönetim aleyhine resmi bir şikayette bulundu."],
+["Ratification", "onaylama, tasdik", "ˌra-tə-fə-ˈkā-shən", "The treaty requires the ratification of all member states.", "Anlaşma, tüm üye devletlerin onayını gerektirir."],
+["Dispute", "anlaşmazlık, ihtilaf", "dɪ-ˈspyūt", "The land dispute between the two neighbors went to court.", "İki komşu arasındaki arazi anlaşmazlığı mahkemeye intikal etti."],
+["Gentrification", "soylulaştırma (eski semtlerin yenilenmesi süreci)", "ˌjen-trə-fə-ˈkā-shən", "Rapid gentrification has forced many local residents to move out.", "Hızlı soylulaştırma, birçok yerli sakinini taşınmaya mecbur bıraktı."],
+["Revoke", "iptal etmek, yürürlükten kaldırmak", "rɪ-ˈvōk", "The judge threatened to revoke his driver license.", "Yargıç, onun sürücü belgesini iptal etmekle tehdit etti."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

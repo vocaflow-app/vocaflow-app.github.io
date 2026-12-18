@@ -1282,7 +1282,14 @@ const WORDS = [
 ["Ratification", "onaylama, tasdik", "ˌra-tə-fə-ˈkā-shən", "The treaty requires the ratification of all member states.", "Anlaşma, tüm üye devletlerin onayını gerektirir."],
 ["Dispute", "anlaşmazlık, ihtilaf", "dɪ-ˈspyūt", "The land dispute between the two neighbors went to court.", "İki komşu arasındaki arazi anlaşmazlığı mahkemeye intikal etti."],
 ["Gentrification", "soylulaştırma (eski semtlerin yenilenmesi süreci)", "ˌjen-trə-fə-ˈkā-shən", "Rapid gentrification has forced many local residents to move out.", "Hızlı soylulaştırma, birçok yerli sakinini taşınmaya mecbur bıraktı."],
-["Revoke", "iptal etmek, yürürlükten kaldırmak", "rɪ-ˈvōk", "The judge threatened to revoke his driver license.", "Yargıç, onun sürücü belgesini iptal etmekle tehdit etti."]
+["Revoke", "iptal etmek, yürürlükten kaldırmak", "rɪ-ˈvōk", "The judge threatened to revoke his driver license.", "Yargıç, onun sürücü belgesini iptal etmekle tehdit etti."],
+["Diversification", "çeşitlendirme", "daɪ-vɜːr-sə-fɪ-ˈkeɪ-ʃən", "Diversification of the investment portfolio reduces overall risk.", "Yatırım portföyünün çeşitlendirilmesi genel riski azaltır."],
+["Deficit", "açık, bütçe açığı", "ˈdef-ɪ-sɪt", "The company reported a severe budget deficit this quarter.", "Şirket bu çeyrekte ciddi bir bütçe açığı bildirdi."],
+["Divestment", "yatırımı geri çekme, elden çıkarma", "daɪ-ˈvest-mənt", "The firm announced the divestment of its non-core assets.", "Firma, ana faaliyete dahil olmayan varlıklarını elden çıkardığını duyurdu."],
+["Valuation", "değerleme, kıymet takdiri", "væl-ju-ˈeɪ-ʃən", "An independent valuation of the startup was conducted.", "Girişim için bağımsız bir değerleme yapıldı."],
+["Kachunk", "kasa veya ödeme sesi", "kə-ˈtʃʌŋk", "The register made a kachunk sound as the cash drawer opened.", "Para çekmecesi açıldığında yazar kasa bir ses çıkardı."],
+["Venture", "girişim, riskli yatırım", "ˈven-tʃər", "They funded a new tech venture in Silicon Valley.", "Silikon Vadisi'nde yeni bir teknoloji girişimini finanse ettiler."],
+["Delegation", "yetki devri, heyet", "del-ɪ-ˈɡeɪ-ʃən", "Effective delegation is essential for a busy manager.", "Etkili yetki devri, meşgul bir yönetici için esastır."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

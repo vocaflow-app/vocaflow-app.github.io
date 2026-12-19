@@ -1289,7 +1289,14 @@ const WORDS = [
 ["Valuation", "değerleme, kıymet takdiri", "væl-ju-ˈeɪ-ʃən", "An independent valuation of the startup was conducted.", "Girişim için bağımsız bir değerleme yapıldı."],
 ["Kachunk", "kasa veya ödeme sesi", "kə-ˈtʃʌŋk", "The register made a kachunk sound as the cash drawer opened.", "Para çekmecesi açıldığında yazar kasa bir ses çıkardı."],
 ["Venture", "girişim, riskli yatırım", "ˈven-tʃər", "They funded a new tech venture in Silicon Valley.", "Silikon Vadisi'nde yeni bir teknoloji girişimini finanse ettiler."],
-["Delegation", "yetki devri, heyet", "del-ɪ-ˈɡeɪ-ʃən", "Effective delegation is essential for a busy manager.", "Etkili yetki devri, meşgul bir yönetici için esastır."]
+["Delegation", "yetki devri, heyet", "del-ɪ-ˈɡeɪ-ʃən", "Effective delegation is essential for a busy manager.", "Etkili yetki devri, meşgul bir yönetici için esastır."],
+["Haughty", "kibirli, gururlu", "HAW-tee", "His haughty attitude alienated his colleagues.", "Onun kibirli tavrı iş arkadaşlarını uzaklaştırdı."],
+["Flustered", "kafası karışmış, telaşlı", "FLUS-tərd", "She became flustered when asked unexpected questions.", "Beklenmedik sorular sorulduğunda kafası karıştı."],
+["Wistful", "özlem dolu, hüzünlü", "WIST-fəl", "He cast a wistful glance at his childhood home.", "Çocukluk evine hüzünlü bir bakış attı."],
+["Forlorn", "kimsesiz, zavallı, terk edilmiş", "fər-LORN", "The stray dog looked so forlorn in the rain.", "Sokak köpeği yağmurda o kadar zavallı görünüyordu ki."],
+["Frenetic", "çılgın, telaşlı, meşakkatli", "frə-NET-ik", "The frenetic pace of city life can cause anxiety.", "Şehir hayatının çılgın temposu kaygıya neden olabilir."],
+["Wince", "yüzünü buruşturmak, irkilmek", "WINS", "She let out a wince of pain as the doctor examined her knee.", "Doktor dizini muayene ederken acıyla yüzünü buruşturdu."],
+["Hapless", "talihsiz, şanssız", "HAP-ləs", "The hapless tourist lost his wallet on his first day.", "Talihsiz turist ilk gününde cüzdanını kaybetti."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

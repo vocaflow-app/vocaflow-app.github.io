@@ -1296,7 +1296,14 @@ const WORDS = [
 ["Forlorn", "kimsesiz, zavallı, terk edilmiş", "fər-LORN", "The stray dog looked so forlorn in the rain.", "Sokak köpeği yağmurda o kadar zavallı görünüyordu ki."],
 ["Frenetic", "çılgın, telaşlı, meşakkatli", "frə-NET-ik", "The frenetic pace of city life can cause anxiety.", "Şehir hayatının çılgın temposu kaygıya neden olabilir."],
 ["Wince", "yüzünü buruşturmak, irkilmek", "WINS", "She let out a wince of pain as the doctor examined her knee.", "Doktor dizini muayene ederken acıyla yüzünü buruşturdu."],
-["Hapless", "talihsiz, şanssız", "HAP-ləs", "The hapless tourist lost his wallet on his first day.", "Talihsiz turist ilk gününde cüzdanını kaybetti."]
+["Hapless", "talihsiz, şanssız", "HAP-ləs", "The hapless tourist lost his wallet on his first day.", "Talihsiz turist ilk gününde cüzdanını kaybetti."],
+["Wrought", "işlenmiş, dövülmüş", "rawt", "The balcony features intricate wrought iron railings.", "Balkonda karmaşık desenli ferforje korkuluklar yer alıyor."],
+["Niche", "niş, oyuk, özel alan", "neesh", "A small statue was placed inside the wall niche.", "Duvar nişinin içine küçük bir heykeltıraşlık eseri yerleştirilmişti."],
+["Warp", "eğrilmek, bükülmek", "wawrp", "Excessive moisture can cause wooden panels to warp over time.", "Aşırı nem, ahşap panellerin zamanla eğrilmesine neden olabilir."],
+["Kitsch", "değersiz ve zevksiz sanat eseri", "kich", "The interior design borders on kitsch with its bright plastic furnishings.", "İç mekan tasarımı, parlak plastik mobilyalarıyla kitsch sınırlarında geziniyor."],
+["Wainscot", "ahşap duvar kaplaması", "WAYN-skut", "Dark wood wainscot adds warmth to the traditional dining room.", "Koyu ahşap duvar kaplaması geleneksel yemek odasına sıcaklık katıyor."],
+["Knot", "odun gözü, düğüm", "not", "Natural wood knots add character to the custom table.", "Doğal ahşap budakları özel yapım masaya karakter katıyor."],
+["Nexus", "odak noktası, bağlantı", "NEK-sus", "The central atrium serves as the architectural nexus of the building.", "Merkezi atriyum, binanın mimari odak noktası olarak hizmet veriyor."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

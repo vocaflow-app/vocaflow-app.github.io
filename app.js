@@ -1303,7 +1303,14 @@ const WORDS = [
 ["Kitsch", "değersiz ve zevksiz sanat eseri", "kich", "The interior design borders on kitsch with its bright plastic furnishings.", "İç mekan tasarımı, parlak plastik mobilyalarıyla kitsch sınırlarında geziniyor."],
 ["Wainscot", "ahşap duvar kaplaması", "WAYN-skut", "Dark wood wainscot adds warmth to the traditional dining room.", "Koyu ahşap duvar kaplaması geleneksel yemek odasına sıcaklık katıyor."],
 ["Knot", "odun gözü, düğüm", "not", "Natural wood knots add character to the custom table.", "Doğal ahşap budakları özel yapım masaya karakter katıyor."],
-["Nexus", "odak noktası, bağlantı", "NEK-sus", "The central atrium serves as the architectural nexus of the building.", "Merkezi atriyum, binanın mimari odak noktası olarak hizmet veriyor."]
+["Nexus", "odak noktası, bağlantı", "NEK-sus", "The central atrium serves as the architectural nexus of the building.", "Merkezi atriyum, binanın mimari odak noktası olarak hizmet veriyor."],
+["Vagabond", "başıboş gezgin", "VA-gə-bɒnd", "The vagabond traveled across Europe with only a small backpack.", "Başıboş gezgin, yalnızca küçük bir sırt çantasıyla Avrupa'yı dolaştı."],
+["Verdant", "yeşillik, bitki örtüsü zengin", "Vɜːr-dənt", "We hiked through the verdant valleys of the northern region.", "Kuzey bölgesinin yeşillik vadilerinden yürüyerek geçtik."],
+["Vicinity", "civar, yakın çevre", "və-SIN-ə-ti", "Are there any good restaurants in the vicinity of the hotel?", "Otelin civarında iyi bir restoran var mı?"],
+["Voyage", "uzun deniz veya uzay yolculuğu", "VOI-ɪdʒ", "Their sea voyage across the Atlantic took nearly three weeks.", "Atlantik üzerindeki deniz yolculukları neredeyse üç hafta sürdü."],
+["Vortex", "girdap, hortum", "Vɔːr-teks", "The boat was suddenly caught in a powerful river vortex.", "Tekne aniden güçlü bir nehir girdabına kapıldı."],
+["Nomad", "göçebe", "NO-mæd", "Desert nomads move constantly to find fresh water for their animals.", "Çöl göçebeleri hayvanları için temiz su bulmak amacıyla sürekli hareket eder."],
+["Nook", "bucak, kuytu köşe", "nʊk", "We found a quiet nook on the island to watch the sunset.", "Adada gün batımını izlemek için sessiz bir kuytu köşe bulduk."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

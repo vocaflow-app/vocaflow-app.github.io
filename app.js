@@ -1310,7 +1310,14 @@ const WORDS = [
 ["Voyage", "uzun deniz veya uzay yolculuğu", "VOI-ɪdʒ", "Their sea voyage across the Atlantic took nearly three weeks.", "Atlantik üzerindeki deniz yolculukları neredeyse üç hafta sürdü."],
 ["Vortex", "girdap, hortum", "Vɔːr-teks", "The boat was suddenly caught in a powerful river vortex.", "Tekne aniden güçlü bir nehir girdabına kapıldı."],
 ["Nomad", "göçebe", "NO-mæd", "Desert nomads move constantly to find fresh water for their animals.", "Çöl göçebeleri hayvanları için temiz su bulmak amacıyla sürekli hareket eder."],
-["Nook", "bucak, kuytu köşe", "nʊk", "We found a quiet nook on the island to watch the sunset.", "Adada gün batımını izlemek için sessiz bir kuytu köşe bulduk."]
+["Nook", "bucak, kuytu köşe", "nʊk", "We found a quiet nook on the island to watch the sunset.", "Adada gün batımını izlemek için sessiz bir kuytu köşe bulduk."],
+["Reassure", "biri̇ni̇ teselli̇ etmek, güvence vermek", "ri-ə-SHUR", "She tried to reassure him before the interview.", "Görüşmeden önce onu teselli etmeye çalıştı."],
+["Routinely", "düzenli olarak, mutat şeKi̇lde", "roo-TEEN-lee", "We routinely check the system for errors.", "Sistemi hatalar için düzenli olarak kontrol ediyoruz."],
+["Emphasise", "vurgulamak, üstünde durmak", "EM-fuh-syz", "The teacher will emphasise the main points.", "Öğretmen ana noktaları vurgulayacak."],
+["Endorse", "onaylamak, destelemek", "en-DORS", "Many experts endorse this healthy diet plan.", "Birçok uzman bu sağlıklı diyet planını destekliyor."],
+["Deter", "caydırmak, vazgeçirmek", "di-TUR", "High prices might deter customers from buying.", "Yüksek fiyatlar müşterileri satın almaktan caydırabilir."],
+["Elicit", "ortaya çıKarmak, bilgi almak", "i-LIS-it", "The question helped to elicit honest answers.", "Soru dürüst cevapların ortaya çıkmasına yardımcı oldu."],
+["Reconcile", "uzlaştırmak, arayı düzeltmek", "REK-uhn-syl", "They managed to reconcile after a long argument.", "Uzun bir tartışmanın ardından uzlaşmayı başardılar."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

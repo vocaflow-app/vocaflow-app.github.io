@@ -1317,7 +1317,14 @@ const WORDS = [
 ["Endorse", "onaylamak, destelemek", "en-DORS", "Many experts endorse this healthy diet plan.", "Birçok uzman bu sağlıklı diyet planını destekliyor."],
 ["Deter", "caydırmak, vazgeçirmek", "di-TUR", "High prices might deter customers from buying.", "Yüksek fiyatlar müşterileri satın almaktan caydırabilir."],
 ["Elicit", "ortaya çıKarmak, bilgi almak", "i-LIS-it", "The question helped to elicit honest answers.", "Soru dürüst cevapların ortaya çıkmasına yardımcı oldu."],
-["Reconcile", "uzlaştırmak, arayı düzeltmek", "REK-uhn-syl", "They managed to reconcile after a long argument.", "Uzun bir tartışmanın ardından uzlaşmayı başardılar."]
+["Reconcile", "uzlaştırmak, arayı düzeltmek", "REK-uhn-syl", "They managed to reconcile after a long argument.", "Uzun bir tartışmanın ardından uzlaşmayı başardılar."],
+["Proportion", "oran, orantı", "prə-POR-shən", "The proportion of the windows creates a harmonious facade.", "Pencerelerin oranı uyumlu bir cephe oluşturuyor."],
+["Piazza", "meydan, piazza", "pee-AT-sə", "A central piazza connects the different commercial zones.", "Merkezi bir meydan farklı ticari bölgeleri birbirine bağlıyor."],
+["Perspective", "perspektif, bakış açısı", "pər-SPEK-tiv", "The drawing uses a two-point perspective technique.", "Çizim iki kaçış noktalı perspektif tekniğini kullanıyor."],
+["Polychrome", "çok renkli", "PAH-lee-krohm", "The interior features striking polychrome tiles.", "İç mekanda dikkat çekici çok renkli karolar yer alıyor."],
+["Portal", "anıtsal kapı, portal", "POR-təl", "The grand stone portal welcomes visitors into the cathedral.", "Görkemli taş portal ziyaretçileri katedralin içine karşılıyor."],
+["Urbanization", "kentleşme", "ər-bə-nə-ZAY-shən", "Rapid urbanization is reshaping our modern cities.", "Hızlı kentleşme modern şehirlerimizi yeniden şekillendiriyor."],
+["Upholstery", "döşemelik kumaş", "up-HOH-lə-stree", "The designer selected velvet upholstery for the armchairs.", "Tasarımcı koltuklar için kadife döşemelik kumaş seçti."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1324,7 +1324,14 @@ const WORDS = [
 ["Polychrome", "çok renkli", "PAH-lee-krohm", "The interior features striking polychrome tiles.", "İç mekanda dikkat çekici çok renkli karolar yer alıyor."],
 ["Portal", "anıtsal kapı, portal", "POR-təl", "The grand stone portal welcomes visitors into the cathedral.", "Görkemli taş portal ziyaretçileri katedralin içine karşılıyor."],
 ["Urbanization", "kentleşme", "ər-bə-nə-ZAY-shən", "Rapid urbanization is reshaping our modern cities.", "Hızlı kentleşme modern şehirlerimizi yeniden şekillendiriyor."],
-["Upholstery", "döşemelik kumaş", "up-HOH-lə-stree", "The designer selected velvet upholstery for the armchairs.", "Tasarımcı koltuklar için kadife döşemelik kumaş seçti."]
+["Upholstery", "döşemelik kumaş", "up-HOH-lə-stree", "The designer selected velvet upholstery for the armchairs.", "Tasarımcı koltuklar için kadife döşemelik kumaş seçti."],
+["Remuneration", "ücret, maaş", "ri-myü-nə-REY-shən", "The executives negotiated a higher remuneration package for the upcoming year.", "Yöneticiler, gelecek yıl için daha yüksek bir ücret paketi konusunda müzakere etti."],
+["Recession", "ekonomik durgunluk, resesyon", "ri-SESH-ən", "Many small businesses struggled to survive during the global recession.", "Birçok küçük işletme küresel durgunluk sırasında hayatta kalmakta zorlandı."],
+["Reimbursement", "masraf karşılığı ödeme, geri ödeme", "ree-im-BÙRS-mənt", "Employees must submit their receipts to get a travel expense reimbursement.", "Çalışanlar seyahat masrafı iadesi alabilmek için fişlerini teslim etmelidir."],
+["Ration", "pay, tayın, kısıtlı miktar", "RASH-ən", "The company had to ration its office supplies due to budget cuts.", "Şirket bütçe kesintileri nedeniyle ofis malzemelerini kısıtlı kullanmak zorunda kaldı."],
+["Redundancy", "işten çıkarma, fazlalık", "ri-DÜN-dən-see", "He received a generous severance pay after the structural redundancy.", "Yapısal işten çıkarmanın ardından kendisine cömert bir kıdem tazminatı ödendi."],
+["Rivalry", "rekabet, çekişme", "RĪ-vəl-ree", "Fierce rivalry between the two tech giants led to lower prices for consumers.", "İki teknoloji devi arasındaki kıyasıya rekabet, tüketiciler için daha düşük fiyatlara yol açtı."],
+["Rebate", "indirim, iade", "REE-beyt", "Customers can claim a tax rebate on energy-efficient home appliances.", "Müşteriler enerji tasarruflu ev aletlerinde vergi iadesi talep edebilirler."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

@@ -1331,7 +1331,14 @@ const WORDS = [
 ["Ration", "pay, tayın, kısıtlı miktar", "RASH-ən", "The company had to ration its office supplies due to budget cuts.", "Şirket bütçe kesintileri nedeniyle ofis malzemelerini kısıtlı kullanmak zorunda kaldı."],
 ["Redundancy", "işten çıkarma, fazlalık", "ri-DÜN-dən-see", "He received a generous severance pay after the structural redundancy.", "Yapısal işten çıkarmanın ardından kendisine cömert bir kıdem tazminatı ödendi."],
 ["Rivalry", "rekabet, çekişme", "RĪ-vəl-ree", "Fierce rivalry between the two tech giants led to lower prices for consumers.", "İki teknoloji devi arasındaki kıyasıya rekabet, tüketiciler için daha düşük fiyatlara yol açtı."],
-["Rebate", "indirim, iade", "REE-beyt", "Customers can claim a tax rebate on energy-efficient home appliances.", "Müşteriler enerji tasarruflu ev aletlerinde vergi iadesi talep edebilirler."]
+["Rebate", "indirim, iade", "REE-beyt", "Customers can claim a tax rebate on energy-efficient home appliances.", "Müşteriler enerji tasarruflu ev aletlerinde vergi iadesi talep edebilirler."],
+["Litigation", "dava açma, yargı yolu", "li-ti-GAY-shuhn", "The company tried to avoid costly litigation.", "Şirket masraflı davalardan kaçınmaya çalıştı."],
+["Legislation", "yasama, kanunlar", "lej-isl-AY-shuhn", "New legislation aims to protect consumer rights.", "Yeni mevzuat tüketici haklarını korumayı amaçlamaktadır."],
+["Loopholes", "yasal boşluklar", "LOOP-hohlz", "Lawyers found loopholes in the tax system.", "Avukatlar vergi sisteminde yasal boşluklar buldu."],
+["Legitimate", "meşru, yasal", "li-JIT-uh-mit", "Citizens have legitimate concerns about privacy.", "Vatandaşların gizlilik konusunda meşru endişeleri var."],
+["Vindication", "aklanma, haklı çıkma", "vin-di-KAY-shuhn", "The court ruling brought full vindication for the activist.", "Mahkeme kararı aktivist için tam bir aklanma sağladı."],
+["Veto", "veto etmek", "VEE-toh", "The president decided to veto the controversial bill.", "Başkan tartışmalı tasarıyı veto etmeye karar verdi."],
+["Vigilante", "kanunsuz adalet arayan kişi", "vij-uh-LAN-tee", "Police warned citizens against taking the law into vigilante hands.", "Polis vatandaşları kendi adaletini aramaya karşı uyardı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

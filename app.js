@@ -1338,7 +1338,14 @@ const WORDS = [
 ["Legitimate", "meşru, yasal", "li-JIT-uh-mit", "Citizens have legitimate concerns about privacy.", "Vatandaşların gizlilik konusunda meşru endişeleri var."],
 ["Vindication", "aklanma, haklı çıkma", "vin-di-KAY-shuhn", "The court ruling brought full vindication for the activist.", "Mahkeme kararı aktivist için tam bir aklanma sağladı."],
 ["Veto", "veto etmek", "VEE-toh", "The president decided to veto the controversial bill.", "Başkan tartışmalı tasarıyı veto etmeye karar verdi."],
-["Vigilante", "kanunsuz adalet arayan kişi", "vij-uh-LAN-tee", "Police warned citizens against taking the law into vigilante hands.", "Polis vatandaşları kendi adaletini aramaya karşı uyardı."]
+["Vigilante", "kanunsuz adalet arayan kişi", "vij-uh-LAN-tee", "Police warned citizens against taking the law into vigilante hands.", "Polis vatandaşları kendi adaletini aramaya karşı uyardı."],
+["Therapeutic", "tedavi edici, iyileştirici", "ther-uh-PYOO-tik", "Yoga has therapeutic benefits for both mind and body.", "Yoga, hem zihin hem de beden için tedavi edici faydalara sahiptir."],
+["Sympathetic", "sempatik, anlayışlı", "sim-puh-THET-ik", "She was very sympathetic when I told her about my health issues.", "Sağlık sorunlarımdan bahsettiğimde oldukça anlayışlıydı."],
+["Toxicity", "toksisite, zehirlilik", "tok-SIS-i-tee", "Doctors monitored the toxicity levels in the patient's blood.", "Doktorlar hastanın kanındaki toksisite seviyelerini izlediler."],
+["Sedative", "sakinleştirici, yatıştırıcı", "SED-uh-tiv", "The doctor gave her a mild sedative before the surgery.", "Doktor ameliyattan önce ona hafif bir sakinleştirici verdi."],
+["Stamina", "dayanıklılık, direnç", "STAM-uh-nuh", "Running marathons requires great physical and mental stamina.", "Maraton koşmak büyük bir fiziksel ve zihinsel dayanıklılık gerektirir."],
+["Symptom", "belirti, semptom", "SIM-tuhm", "A persistent cough is a common symptom of this illness.", "İnatçı bir öksürük bu hastalığın yaygın bir belirtisidir."],
+["Kinesiology", "kineziyoloji, hareket bilimi", "ki-nee-zee-OL-uh-jee", "She studies kinesiology to understand how muscles function.", "Kasların nasıl çalıştığını anlamak için kineziyoloji okuyor."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

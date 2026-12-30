@@ -1345,7 +1345,14 @@ const WORDS = [
 ["Sedative", "sakinleştirici, yatıştırıcı", "SED-uh-tiv", "The doctor gave her a mild sedative before the surgery.", "Doktor ameliyattan önce ona hafif bir sakinleştirici verdi."],
 ["Stamina", "dayanıklılık, direnç", "STAM-uh-nuh", "Running marathons requires great physical and mental stamina.", "Maraton koşmak büyük bir fiziksel ve zihinsel dayanıklılık gerektirir."],
 ["Symptom", "belirti, semptom", "SIM-tuhm", "A persistent cough is a common symptom of this illness.", "İnatçı bir öksürük bu hastalığın yaygın bir belirtisidir."],
-["Kinesiology", "kineziyoloji, hareket bilimi", "ki-nee-zee-OL-uh-jee", "She studies kinesiology to understand how muscles function.", "Kasların nasıl çalıştığını anlamak için kineziyoloji okuyor."]
+["Kinesiology", "kineziyoloji, hareket bilimi", "ki-nee-zee-OL-uh-jee", "She studies kinesiology to understand how muscles function.", "Kasların nasıl çalıştığını anlamak için kineziyoloji okuyor."],
+["Vexation", "Can sıkıntısı, öfke", "vek-SAY-shun", "He could not hide his vexation at the delay.", "Gecikmedeki can sıkıntısını gizleyemedi."],
+["Nostalgic", "Nostaljik, özlem dolu", "nos-TAL-jik", "Old photos always make her feel nostalgic.", "Eski fotoğraflar her zaman ona nostaljik hissettirir."],
+["Frenzy", "Aşırı heyecan, çılgınlık hali", "FREN-zee", "The unexpected news threw the office into a frenzy.", "Beklenmeyen haber ofisi tam bir çılgınlık haline soktu."],
+["Validation", "Onaylanma, değer görme hissi", "val-i-DAY-shun", "She sought emotional validation from her friends.", "Arkadaşlarından duygusal onay arıyordu."],
+["Nihilism", "Hiççilik, hiçbir şeye inanmama durumu", "NY-hil-iz-um", "His teenage poetry reflected a deep sense of nihilism.", "Ergenlik dönemi şiirleri derin bir hiççilik duygusunu yansıtıyordu."],
+["Floundering", "Ne yapacağını bilememe, bocalama", "FLOWN-der-ing", "She felt like she was floundering emotionally after the breakup.", "Ayrılıktan sonra duygusal olarak bocaladığını hissediyordu."],
+["Neutrality", "Tarafsızlık, duygusuzluk", "noo-TRAL-i-tee", "He maintained emotional neutrality during the argument.", "Tartışma sırasında duygusal tarafsızlığını korudu."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

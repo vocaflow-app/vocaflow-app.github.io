@@ -1352,7 +1352,14 @@ const WORDS = [
 ["Validation", "Onaylanma, değer görme hissi", "val-i-DAY-shun", "She sought emotional validation from her friends.", "Arkadaşlarından duygusal onay arıyordu."],
 ["Nihilism", "Hiççilik, hiçbir şeye inanmama durumu", "NY-hil-iz-um", "His teenage poetry reflected a deep sense of nihilism.", "Ergenlik dönemi şiirleri derin bir hiççilik duygusunu yansıtıyordu."],
 ["Floundering", "Ne yapacağını bilememe, bocalama", "FLOWN-der-ing", "She felt like she was floundering emotionally after the breakup.", "Ayrılıktan sonra duygusal olarak bocaladığını hissediyordu."],
-["Neutrality", "Tarafsızlık, duygusuzluk", "noo-TRAL-i-tee", "He maintained emotional neutrality during the argument.", "Tartışma sırasında duygusal tarafsızlığını korudu."]
+["Neutrality", "Tarafsızlık, duygusuzluk", "noo-TRAL-i-tee", "He maintained emotional neutrality during the argument.", "Tartışma sırasında duygusal tarafsızlığını korudu."],
+["Auditing", "hesap denetimi", "AW-di-ting", "The annual auditing of the company finances is mandatory.", "Şirket finansalının yıllık denetimi zorunludur."],
+["Arbitrage", "fiyat farkından kâr etme", "AR-bi-trahj", "Arbitrage opportunities in the market disappeared quickly.", "Pazardaki arbitraj fırsatları hızla ortadan kayboldu."],
+["Amortization", "borç veya maliyeti zamana yayarak eritme", "a-mor-ti-ZAY-shun", "The amortization schedule outlines the loan payments.", "Amortisman tablosu kredi ödemelerini özetlemektedir."],
+["Aggregation", "veri toplama ve birleştirme", "a-gri-GAY-shun", "Data aggregation helps analysts spot market trends.", "Veri toplama, analistlerin piyasa trendlerini fark etmesine yardımcı olur."],
+["Allocation", "kaynak tahsisi", "a-lo-KAY-shun", "Budget allocation requires careful planning.", "Bütçe tahsisi dikkatli planlama gerektirir."],
+["Appraisal", "değerleme, kıymet biçme", "a-PREY-zul", "A professional appraisal of the property was conducted.", "Mülkün profesyonel bir değerlemesi yapıldı."],
+["Recapitalization", "yeniden sermayelendirme", "ree-ka-pi-tuh-li-ZAY-shun", "The struggling firm needed a quick recapitalization.", "Zor durumdaki şirketin acil bir yeniden sermayelendirmeye ihtiyacı vardı."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 

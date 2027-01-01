@@ -1359,7 +1359,14 @@ const WORDS = [
 ["Aggregation", "veri toplama ve birleştirme", "a-gri-GAY-shun", "Data aggregation helps analysts spot market trends.", "Veri toplama, analistlerin piyasa trendlerini fark etmesine yardımcı olur."],
 ["Allocation", "kaynak tahsisi", "a-lo-KAY-shun", "Budget allocation requires careful planning.", "Bütçe tahsisi dikkatli planlama gerektirir."],
 ["Appraisal", "değerleme, kıymet biçme", "a-PREY-zul", "A professional appraisal of the property was conducted.", "Mülkün profesyonel bir değerlemesi yapıldı."],
-["Recapitalization", "yeniden sermayelendirme", "ree-ka-pi-tuh-li-ZAY-shun", "The struggling firm needed a quick recapitalization.", "Zor durumdaki şirketin acil bir yeniden sermayelendirmeye ihtiyacı vardı."]
+["Recapitalization", "yeniden sermayelendirme", "ree-ka-pi-tuh-li-ZAY-shun", "The struggling firm needed a quick recapitalization.", "Zor durumdaki şirketin acil bir yeniden sermayelendirmeye ihtiyacı vardı."],
+["Tantalize", "birini bir şeyle heveslendirip mahrum bırakmak", "TAN-tuh-lyz", "The smell of fresh pastries began to tantalize everyone in the room.", "Taze hamur işlerinin kokusu odadaki herkesi cezbetmeye başladı."],
+["Winsome", "tatlı ve sevimli", "WIN-sum", "She won the audience over with her winsome smile.", "Sevimli gülümsemesiyle dinleyicileri kazandı."],
+["Impetuous", "düşünmeden yapılan, aceleci", "im-PECH-oo-us", "His impetuous decision to quit his job surprised us all.", "İşinden ayrılma yönündeki aceleci kararı hepimizi şaşırtti."],
+["Trenchant", "keskin ve etkili (eleştiri vb.)", "TREN-chuhnt", "The critic wrote a trenchant review of the new movie.", "Eleştirmen yeni film hakkında keskin bir inceleme yazdı."],
+["Inept", "beceriksiz, yetersiz", "in-EPT", "His inept handling of the crisis made matters worse.", "Krizi beceriksizce yönetmesi işleri daha da kötüleştirdi."],
+["Tenuous", "zayıf, çok ince (bağlantı vb.)", "TEN-yoo-us", "There is only a tenuous link between the two events.", "İki olay arasında yalnızca zayıf bir bağlantı var."],
+["Incorporate", "bütünleştirmek, dahil etmek", "in-KOR-puh-rayt", "We should incorporate these suggestions into the plan.", "Bu önerileri plana dahil etmeliyiz."]
 ].filter((v,i,a)=>a.findIndex(x=>x[0].toLowerCase()===v[0].toLowerCase())===i)
  .map(([english,meaning,pronunciation,example,translation])=>({english,meaning,pronunciation,example,translation}));
 
